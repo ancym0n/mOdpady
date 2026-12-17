@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">mOdpady</string>
+    <string name="widget_name">mOdpady · upcoming pickups</string>
+    <string name="widget_description">Shows upcoming waste pickup dates with category icons, sized automatically.</string>
+</resources>

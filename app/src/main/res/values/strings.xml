@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">mOdpady</string>
+    <string name="widget_name">mOdpady · najbliższe wywozy</string>
+    <string name="widget_description">Najbliższe terminy wywozu z ikonami frakcji, automatycznie dopasowane do rozmiaru.</string>
+</resources>

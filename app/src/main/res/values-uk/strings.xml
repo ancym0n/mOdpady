@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">mOdpady</string>
+    <string name="widget_name">mOdpady · найближчі вивози</string>
+    <string name="widget_description">Показує найближчі дати вивозу відходів з іконками фракцій.</string>
+</resources>

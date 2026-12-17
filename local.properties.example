@@ -1,0 +1,14 @@
+# Skopiuj ten plik jako local.properties i uzupelnij sciezke SDK
+# sdk.dir=/sciezka/do/Android/Sdk
+
+# Opcjonalny klucz Google Maps SDK for Android (bez klucza aplikacja uzywa mapy OSM + przycisku Otworz w Mapach Google)
+MAPS_API_KEY=
+
+# Opcjonalny klucz Google Places API (jesli pusty, aplikacja korzysta z MAPS_API_KEY lub automatycznego fallbacku 19115)
+PLACES_API_KEY=
+
+# Opcjonalny staly klucz podpisywania wydan Release (bez tego Gradle uzyje klucza debug)
+# RELEASE_STORE_FILE=/sciezka/do/modpady-release.jks
+# RELEASE_STORE_PASSWORD=
+# RELEASE_KEY_ALIAS=modpady
+# RELEASE_KEY_PASSWORD=

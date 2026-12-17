@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">mOdpady</string>
+    <string name="widget_name">mOdpady · yaklaşan toplamalar</string>
+    <string name="widget_description">Yaklaşan atık toplama günlerini kategori simgeleriyle gösterir.</string>
+</resources>
