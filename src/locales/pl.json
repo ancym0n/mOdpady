@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "mOdpady · Harmonogram wywozu odpadów dla Polski",
-    "description": "Lekka aplikacja Android z harmonogramem wywozu śmieci offline, przypomnieniami o 19:00, widżetami i wydrukiem A4 na lodówkę. Warszawa, Wrocław, Gdańsk i ponad 6 800 gmin.",
+    "description": "Harmonogram wywozu śmieci offline na Androida: Warszawa, Kraków, Wrocław, Gdańsk, 27 dużych miast i ponad 6 800 gmin. Widżety, alert o 19:00 i wydruk A4 na lodówkę.",
     "privacyTitle": "Polityka prywatności · mOdpady",
     "privacyDescription": "Informacja o prywatności aplikacji mOdpady. Brak kont, brak analityki, lokalne przechowywanie zapisanych adresów."
   },
@@ -186,8 +186,8 @@
   "cities": {
     "eyebrow": "Zasięg w Polsce",
     "title": "Sprawdź swoje miasto",
-    "lead": "mOdpady łączy się bezpośrednio z systemami Warszawa 19115, Ekosystem Wrocław, ŚmiecioPlan, portalami miejskimi (Bydgoszcz, Toruń, Lublin, Sosnowiec, Gliwice, Piaseczno) oraz bazą EcoHarmonogram (ponad 6 800 gmin i miast). Miasta oparte wyłącznie o skanowane PDF czekają na wdrożenie.",
-    "searchPlaceholder": "Wpisz miasto lub gminę, np. Warszawa, Kraków, Wrocław, Gdańsk",
+    "lead": "mOdpady łączy się z systemami Warszawa 19115, Ekosystem Wrocław, ŚmiecioPlan, portalami miejskimi dla Bydgoszczy, Torunia, Lublina, Sosnowca, Gliwic i Piaseczna oraz z bazą EcoHarmonogram w ponad 6 800 gminach. Miasta publikujące skany PDF czekają na wdrożenie.",
+    "searchPlaceholder": "Wpisz miasto, np. Warszawa, Kraków, Wrocław",
     "searchAria": "Szukaj miasta lub gminy",
     "filterAll": "Wszystkie",
     "filterActive": "Działa teraz",
@@ -205,13 +205,13 @@
   },
   "highlights": {
     "eyebrow": "Zbudowane na co dzień",
-    "title": "Szybko, lekko i na każdy telefon",
+    "title": "Szybka na każdym telefonie",
     "card1Title": "Widżety na ekran główny",
-    "card1Body": "Kompaktowy i średni widżet pokazują najbliższy odbiór prosto z lokalnej bazy, z odświeżaniem bez otwierania aplikacji.",
+    "card1Body": "Kompaktowy i średni widżet pokazują najbliższy odbiór z lokalnej bazy, bez uruchamiania aplikacji.",
     "card2Title": "Powiadomienia o 19:00",
-    "card2Body": "Alerty na dzień przed odbiorem ustawiasz osobno dla każdego adresu. Synchronizacja w tle pokazuje wyłącznie pasek postępu i znika po zakończeniu.",
+    "card2Body": "Alerty na dzień przed odbiorem ustawiasz osobno dla każdego adresu. Synchronizacja w tle pokazuje pasek postępu i znika po zakończeniu.",
     "card3Title": "Aktualizacje z GitHuba",
-    "card3Body": "Aplikacja przy starcie sprawdza najnowsze wydanie na GitHubie i pobiera sprawdzoną aktualizację APK z zachowaniem zapisanych adresów.",
+    "card3Body": "Aplikacja przy starcie sprawdza najnowsze wydanie na GitHubie i pobiera aktualizację APK bez utraty zapisanych adresów.",
     "card4Title": "Cztery języki na pokładzie",
     "card4Body": "Pełne tłumaczenie interfejsu, dni tygodnia i zasad segregacji na polski, angielski, ukraiński oraz turecki."
   },
@@ -219,13 +219,13 @@
     "eyebrow": "Częste pytania",
     "title": "Najważniejsze szczegóły",
     "q1": "Czy mOdpady działa bez dostępu do internetu?",
-    "a1": "Tak. Po pobraniu harmonogramu terminy są zapisywane w lokalnej bazie Room na telefonie. Lista, kalendarz, widżety, przypomnienia i generator PDF działają całkowicie offline.",
+    "a1": "Tak. Po pobraniu harmonogramu terminy trafiają do lokalnej bazy Room na telefonie. Lista, kalendarz, widżety, przypomnienia i generator PDF działają offline.",
     "q2": "Skąd pochodzą terminy wywozu?",
-    "a2": "Z oficjalnych miejskich interfejsów Warszawa 19115 (wraz z harmonogramami PDF), Ekosystem Wrocław oraz otwartej bazy EcoHarmonogram obsługującej ponad 6 800 polskich gmin.",
+    "a2": "Z oficjalnych serwisów miejskich: Warszawa 19115 wraz z plikami PDF, Ekosystem Wrocław, ŚmiecioPlan, portale Bydgoszczy, Torunia, Lublina, Sosnowca, Gliwic i Piaseczna oraz EcoHarmonogram dla ponad 6 800 polskich gmin.",
     "q3": "Czy aplikacja zbiera dane osobowe lub lokalizację GPS?",
-    "a3": "Nie. Aplikacja nie ma kont użytkownika, reklam ani telemetrii. Zapisane adresy nie opuszczają urządzenia poza zapytaniem o sam harmonogram.",
+    "a3": "Nie. Aplikacja działa bez kont, reklam i telemetrii. Zapisane adresy pozostają w pamięci telefonu, a sieć służy tylko do pobrania harmonogramu.",
     "q4": "Na jakim Androidzie działa mOdpady?",
-    "a4": "Od Androida 8.0 Oreo wzwyż (API 26+), w tym na najnowszych urządzeniach z Androidem 15."
+    "a4": "Od Androida 8.0 Oreo wzwyż, w tym na urządzeniach z Androidem 15."
   },
   "footer": {
     "tagline": "Harmonogram wywozu odpadów bez reklam i śledzenia.",
@@ -239,15 +239,15 @@
     "eyebrow": "Prywatność",
     "title": "Polityka prywatności",
     "updated": "Ostatnia aktualizacja: grudzień 2026",
-    "intro": "mOdpady to otwarta aplikacja dla systemu Android udostępniana bez kont użytkowników, bez reklam i bez modułów śledzących.",
+    "intro": "mOdpady to otwarta aplikacja dla systemu Android bez kont użytkowników, reklam i modułów śledzących.",
     "s1Title": "Jakie dane zapisujemy",
-    "s1Body": "Wpisane adresy, własne nazwy lokalizacji (np. Dom lub Praca), ustawienia przypomnień i pobrane terminy odbioru są zapisywane wyłącznie w lokalnej pamięci urządzenia w bazie Room.",
+    "s1Body": "Wpisane adresy, własne nazwy lokalizacji, ustawienia przypomnień i pobrane terminy odbioru zapisujemy w lokalnej bazie Room na urządzeniu.",
     "s2Title": "Połączenia sieciowe",
-    "s2Body": "Aplikacja łączy się wyłącznie z oficjalnymi serwisami harmonogramów (Warszawa 19115, Ekosystem Wrocław, EcoHarmonogram) w celu pobrania terminów wywozu oraz opcjonalnie z serwisem GitHub w celu sprawdzenia nowej wersji APK.",
+    "s2Body": "Aplikacja łączy się z oficjalnymi serwisami harmonogramów, w tym Warszawa 19115, Ekosystem Wrocław, ŚmiecioPlan, portalami miejskimi i EcoHarmonogramem, aby pobrać terminy wywozu, oraz z GitHubem przy sprawdzaniu nowej wersji APK.",
     "s3Title": "Uprawnienia Androida",
-    "s3Body": "Uprawnienia do powiadomień i alarmów służą wyłącznie do wyświetlania przypomnień o odbiorze o 19:00 oraz paska postępu podczas pobierania danych.",
+    "s3Body": "Uprawnienia do powiadomień i alarmów służą do dostarczania przypomnień o odbiorze o 19:00 oraz paska postępu podczas pobierania danych.",
     "s4Title": "Usunięcie danych",
-    "s4Body": "Każdą lokalizację można usunąć jednym dotknięciem w ustawieniach aplikacji. Odinstalowanie mOdpady usuwa całą lokalną bazę danych.",
+    "s4Body": "Każdą lokalizację usuniesz jednym dotknięciem w ustawieniach aplikacji. Odinstalowanie mOdpady usuwa całą lokalną bazę danych.",
     "contactTitle": "Kod źródłowy i kontakt",
     "contactBody": "Pełny kod źródłowy aplikacji jest publiczny na licencji GPLv3 w repozytorium ancym0n/mOdpady w serwisie GitHub."
   }

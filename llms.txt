@@ -1,32 +1,32 @@
 # mOdpady
 
-> Free, open-source (GPLv3) Android application for checking Polish municipal waste collection schedules offline, with home screen widgets, 19:00 pickup reminders, and printable A4 PDF schedules.
+> Free, open-source GPLv3 Android application that stores Polish municipal waste pickup schedules offline, with home screen widgets, 19:00 day-before reminders, and printable A4 PDF sheets.
 
 - Website: https://ancymon.dev/mOdpady/
 - GitHub: https://github.com/ancym0n/mOdpady
 - Latest APK: https://github.com/ancym0n/mOdpady/releases/latest/download/mOdpady.apk
-- Privacy Policy: https://ancymon.dev/mOdpady/privacy/
+- Privacy policy: https://ancymon.dev/mOdpady/privacy/
 - Author: [ancymon](https://ancymon.dev/)
 
 ## Features
 
-- Offline Schedule Cache: Stores waste pickup dates locally in Room so schedules work without internet access.
-- Multi-Address Switcher: Saves multiple locations under custom names such as Dom or Praca with one merged timeline.
-- Home Screen Widgets: Includes compact and medium widgets displaying the nearest pickup date directly on the Android home screen.
-- Reliable 19:00 Alerts: Schedules day-before reminders using WorkManager and AlarmManager with per-location control.
-- Custom A4 PDF Generator: Exports fridge-ready A4 schedules in separate pages or combined table layouts sorted by date or fraction.
-- 5-Fraction Sorting Guide: Lists local rules for plastics and metals, paper, glass, bio waste, and mixed waste in four languages.
-- Four Languages: Interface available in Polish, English, Ukrainian, and Turkish.
+- Offline schedule cache: Stores waste pickup dates locally in Room so lists, widgets, and PDF export work offline.
+- Multi-address switcher: Saves multiple locations under custom names such as Dom or Praca with one merged timeline.
+- Home screen widgets: Compact and medium widgets show the next pickup date on the Android home screen.
+- Reliable 19:00 alerts: Schedules day-before reminders using WorkManager and AlarmManager with per-location controls.
+- Custom A4 PDF generator: Exports printable A4 schedules in separate pages or combined table layouts sorted by date or fraction.
+- Sorting guide: Lists local rules for plastics and metals, paper, glass, bio waste, and mixed waste in four languages.
+- Four languages: Interface available in Polish, English, Ukrainian, and Turkish.
 
-## Supported Cities
+## Supported cities
 
 - Warsaw: Warszawa 19115 API and official municipal PDF parser.
 - Wroclaw: Ekosystem Wroclaw schedule API.
-- Poland Nationwide (EcoHarmonogram): Coverage across more than 6,800 Polish cities, towns, and gminas, including Gdansk, Rzeszow, Opole, Bielsko-Biala, Bialystok, Czestochowa, Tychy, Bytom, Zabrze, Sopot, and Pruszkow.
-- Municipal Portals & SmiecioPlan: Direct integrations for Krakow, Poznan, Lodz, Katowice, Szczecin, Gdynia, Zielona Gora, Gorzow Wielkopolski, Bydgoszcz (ProNatura), Torun (MPO), Lublin (KOM-EKO), Sosnowiec (Remondis), Gliwice (XLSX), and Piaseczno.
-- Cities Planned for Future Integrations (currently scanned PDF only): Olsztyn, Kielce, Radom, Rybnik, Legionowo, and Marki.
+- Poland nationwide: EcoHarmonogram coverage across more than 6,800 Polish cities, towns, and gminas, including Gdansk, Rzeszow, Opole, Bielsko-Biala, Bialystok, Czestochowa, Tychy, Bytom, Zabrze, Sopot, and Pruszkow.
+- Municipal portals and SmiecioPlan: Direct integrations for Krakow, Poznan, Lodz, Katowice, Szczecin, Gdynia, Zielona Gora, Gorzow Wielkopolski, Bydgoszcz ProNatura, Torun MPO, Lublin KOM-EKO, Sosnowiec Remondis, Gliwice XLSX, and Piaseczno.
+- Cities queued for future releases with scanned PDFs only: Olsztyn, Kielce, Radom, Rybnik, Legionowo, and Marki.
 
-## Platform & Privacy
+## Platform and privacy
 
-- Android 8.0 Oreo and newer (minSdk 26, Kotlin, Jetpack Compose, Material 3).
-- Collects zero analytics, zero telemetry, and requires zero user accounts. Saved addresses and pickup data stay on the device and query only public municipal APIs.
+- Android 8.0 Oreo and newer (`minSdk` 26, Kotlin, Jetpack Compose, Material 3).
+- Contains zero analytics, zero telemetry, and zero user accounts. Saved addresses and pickup data stay on the device and query public municipal schedule endpoints.

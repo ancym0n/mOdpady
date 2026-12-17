@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "mOdpady · Polonya atık toplama takvimi",
-    "description": "Çevrimdışı atık toplama takvimi, saat 19:00 hatırlatmaları, ana ekran widget'ları ve yazdırılabilir A4 PDF takvimi sunan hafif Android uygulaması. Varşova, Wroclaw, Gdansk ve 6.800'den fazla belediye.",
+    "description": "Varşova, Krakov, Wroclaw, Gdansk, 27 büyük şehir ve 6.800'den fazla belediye için çevrimdışı Android atık toplama takvimi. 19:00 hatırlatmaları, widget'lar ve A4 PDF baskısı.",
     "privacyTitle": "Gizlilik Politikası · mOdpady",
     "privacyDescription": "mOdpady Android uygulaması gizlilik bilgisi. Kullanıcı hesabı yok, analiz yok, veriler yalnızca cihazınızda saklanır."
   },
@@ -186,8 +186,8 @@
   "cities": {
     "eyebrow": "Polonya kapsamı",
     "title": "Şehrinizi kontrol edin",
-    "lead": "mOdpady doğrudan Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, belediye portalları (Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, Piaseczno) ve EcoHarmonogram veritabanına (6.800'den fazla belediye) bağlanır. Yalnızca PDF yayınlayan şehirler planlanmıştır.",
-    "searchPlaceholder": "Şehir veya belediye yazın, örn. Warszawa, Krakow, Wroclaw, Gdansk",
+    "lead": "mOdpady doğrudan Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice ve Piaseczno belediye portalları ile 6.800'den fazla belediyeyi kapsayan EcoHarmonogram veritabanına bağlanır. Yalnızca PDF yayınlayan şehirler planlanmıştır.",
+    "searchPlaceholder": "Şehir yazın, örn. Varşova, Krakov, Wroclaw",
     "searchAria": "Şehir veya belediye ara",
     "filterAll": "Tümü",
     "filterActive": "Şu an aktif",
@@ -205,7 +205,7 @@
   },
   "highlights": {
     "eyebrow": "Günlük kullanım için",
-    "title": "Her telefonda hızlı ve hafif",
+    "title": "Eski telefonlarda bile hızlı",
     "card1Title": "Ana ekran widget'ları",
     "card1Body": "Kompakt ve orta boyutlu widget'lar bir sonraki toplama tarihini doğrudan yerel veritabanından gösterir.",
     "card2Title": "Saat 19:00 hatırlatmaları",
@@ -219,13 +219,13 @@
     "eyebrow": "Sık sorulan sorular",
     "title": "Temel bilgiler",
     "q1": "mOdpady internet bağlantısı olmadan çalışır mı?",
-    "a1": "Evet. İndirilen takvimler telefonunuzdaki yerel Room veritabanında saklanır. Liste, takvim görünümü, widget'lar, hatırlatmalar ve PDF oluşturucu tamamen çevrimdışı çalışır.",
+    "a1": "Evet. İndirilen takvimler telefonunuzdaki yerel Room veritabanında saklanır. Liste, takvim görünümü, widget'lar, hatırlatmalar ve PDF oluşturucu çevrimdışı çalışır.",
     "q2": "Toplama tarihleri nereden geliyor?",
-    "a2": "Warszawa 19115 (resmi PDF takvimleri dahil), Ekosystem Wroclaw ve 6.800'den fazla belediyeyi kapsayan EcoHarmonogram kaynaklarından gelir.",
+    "a2": "Warszawa 19115 ve resmi PDF takvimleri, Ekosystem Wroclaw, SmiecioPlan, Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice ve Piaseczno belediye portalları ile 6.800'den fazla belediyeyi kapsayan EcoHarmonogram kaynaklarından gelir.",
     "q3": "Uygulama kişisel veri veya GPS konumu topluyor mu?",
     "a3": "Hayır. Kullanıcı hesabı, reklam ve telemetri yoktur. Kayıtlı adresler cihazınızda kalır ve yalnızca takvim sorgusu için kullanılır.",
     "q4": "Hangi Android sürümleri destekleniyor?",
-    "a4": "Android 8.0 Oreo ve üzeri (API 26+), güncel Android 15 cihazlar dahil."
+    "a4": "Android 8.0 Oreo ve üzeri, güncel Android 15 cihazlar dahildir."
   },
   "footer": {
     "tagline": "Reklamsız ve takipsiz atık toplama takvimi.",
@@ -241,9 +241,9 @@
     "updated": "Son güncelleme: Aralık 2026",
     "intro": "mOdpady; kullanıcı hesabı, reklam ve izleme kütüphaneleri içermeyen açık kaynaklı bir Android uygulamasıdır.",
     "s1Title": "Cihazda saklanan veriler",
-    "s1Body": "Kayıtlı sokak adresleri, özel konum adları (ör. Ev veya İş), hatırlatma tercihleri ve indirilen toplama günleri yalnızca cihazınızdaki yerel Room veritabanında tutulur.",
+    "s1Body": "Kayıtlı sokak adresleri, özel konum adları, hatırlatma tercihleri ve indirilen toplama günleri cihazınızdaki yerel Room veritabanında tutulur.",
     "s2Title": "Ağ bağlantıları",
-    "s2Body": "Uygulama yalnızca resmi takvim sunucularına (Warszawa 19115, Ekosystem Wroclaw, EcoHarmonogram) ve isteğe bağlı olarak yeni APK sürümü kontrolü için GitHub Releases API'sine bağlanır.",
+    "s2Body": "Uygulama takvimleri indirmek için Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, belediye portalları ve EcoHarmonogram sunucularına bağlanır, ayrıca yeni APK sürümü kontrolü için GitHub Releases API'sine erişir.",
     "s3Title": "Android izinleri",
     "s3Body": "Bildirim ve alarm izinleri yalnızca saat 19:00 hatırlatmalarını göstermek ve veri yenilenirken geçici ilerleme çubuğu sunmak için kullanılır.",
     "s4Title": "Verilerin silinmesi",

@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "mOdpady · Waste collection schedules across Poland",
-    "description": "Lightweight Android app with offline waste pickup schedules, 19:00 alerts, home screen widgets, and printable A4 PDF calendars. Covers Warsaw, Wroclaw, Gdansk, and over 6,800 Polish municipalities.",
-    "privacyTitle": "Privacy Policy · mOdpady",
+    "description": "Offline waste pickup schedules for Android across Warsaw, Krakow, Wroclaw, Gdansk, 27 major cities, and over 6,800 Polish municipalities. Includes 19:00 alerts, widgets, and A4 PDF sheets.",
+    "privacyTitle": "Privacy policy · mOdpady",
     "privacyDescription": "Privacy information for the mOdpady Android app. Zero user accounts, zero analytics, local device storage only."
   },
   "common": {
@@ -77,7 +77,7 @@
     "statusPaused": "Paused"
   },
   "pdf": {
-    "eyebrow": "A4 Fridge Print",
+    "eyebrow": "A4 fridge print",
     "title": "Shape the sheet your way",
     "lead": "Before exporting a PDF inside the app, pick the address layout, sort order, and print size. The preview updates immediately.",
     "groupLayout": "Location layout",
@@ -186,8 +186,8 @@
   "cities": {
     "eyebrow": "Coverage in Poland",
     "title": "Check your city",
-    "lead": "mOdpady connects directly to Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, municipal portals (Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, Piaseczno), and EcoHarmonogram (over 6,800 cities and gminas). Scanned PDF-only cities remain planned.",
-    "searchPlaceholder": "Type a city or gmina, e.g. Warszawa, Krakow, Wroclaw, Gdansk",
+    "lead": "mOdpady connects directly to Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, municipal portals for Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, and Piaseczno, and EcoHarmonogram across more than 6,800 municipalities. Scanned PDF cities remain planned.",
+    "searchPlaceholder": "Type a city, e.g. Warszawa, Krakow, Wroclaw",
     "searchAria": "Search city or municipality",
     "filterAll": "All",
     "filterActive": "Active now",
@@ -205,49 +205,49 @@
   },
   "highlights": {
     "eyebrow": "Built for daily use",
-    "title": "Fast, light, and steady on every phone",
+    "title": "Fast on older phones",
     "card1Title": "Home screen widgets",
-    "card1Body": "Compact and medium widgets display the next collection date directly from local storage without launching the app.",
+    "card1Body": "Compact and medium widgets show the next collection date from local storage without opening the app.",
     "card2Title": "19:00 evening reminders",
-    "card2Body": "Configure day-before alerts per saved address. Background sync shows only a progress bar and disappears when finished.",
+    "card2Body": "Set day-before alerts per saved address. Background sync displays a progress bar and disappears when finished.",
     "card3Title": "GitHub self-updates",
-    "card3Body": "Checks the latest GitHub release on startup and lets you install verified APK updates while keeping saved addresses intact.",
+    "card3Body": "Checks GitHub for newer releases on startup and downloads verified APK updates while keeping your saved addresses.",
     "card4Title": "Four built-in languages",
-    "card4Body": "Complete translations for interface labels, weekday names, and sorting guides in Polish, English, Ukrainian, and Turkish."
+    "card4Body": "Interface labels, weekday names, and sorting guides in Polish, English, Ukrainian, and Turkish."
   },
   "faq": {
     "eyebrow": "Questions",
     "title": "Key details",
     "q1": "Does mOdpady work without an internet connection?",
-    "a1": "Yes. Once downloaded, schedules are stored in a local Room database on your phone. Lists, calendar view, widgets, reminders, and A4 PDF export work completely offline.",
+    "a1": "Yes. Once downloaded, schedules stay in a local Room database on your phone. Lists, calendar view, widgets, reminders, and A4 PDF export work offline.",
     "q2": "Where do pickup schedules come from?",
-    "a2": "From official municipal sources including Warszawa 19115 (plus municipal PDF schedules), Ekosystem Wroclaw, and EcoHarmonogram covering over 6,800 Polish municipalities.",
+    "a2": "From official sources including Warszawa 19115 and municipal PDFs, Ekosystem Wroclaw, SmiecioPlan, direct portals in Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, and Piaseczno, and EcoHarmonogram covering over 6,800 Polish municipalities.",
     "q3": "Does the app collect personal data or GPS location?",
-    "a3": "No. There are zero user accounts, zero ads, and zero analytics. Saved addresses stay on the device and only query schedule endpoints.",
+    "a3": "No. There are no user accounts, ads, or analytics. Saved addresses stay on your device and only query schedule servers.",
     "q4": "Which Android versions are supported?",
-    "a4": "Android 8.0 Oreo and newer (API 26+), including current Android 15 devices."
+    "a4": "Android 8.0 Oreo and newer, including Android 15 devices."
   },
   "footer": {
-    "tagline": "Waste collection schedules with zero ads and zero tracking.",
-    "privacy": "Privacy Policy",
-    "source": "GitHub Repository",
-    "releases": "APK Releases",
+    "tagline": "Waste collection schedules without ads or tracking.",
+    "privacy": "Privacy policy",
+    "source": "GitHub repository",
+    "releases": "APK releases",
     "llms": "llms.txt",
-    "license": "GPLv3 License · Android 8.0+"
+    "license": "GPLv3 license · Android 8.0+"
   },
   "privacy": {
     "eyebrow": "Privacy",
-    "title": "Privacy Policy",
+    "title": "Privacy policy",
     "updated": "Last updated: December 2026",
-    "intro": "mOdpady is an open-source Android application provided without user accounts, advertisements, or tracking libraries.",
+    "intro": "mOdpady is an open-source Android app without user accounts, advertisements, or tracking libraries.",
     "s1Title": "Data stored on device",
-    "s1Body": "Saved street addresses, custom location labels (such as Home or Work), reminder preferences, and downloaded pickup dates are stored exclusively in the local Room database on your device.",
+    "s1Body": "Saved street addresses, custom place labels, reminder preferences, and downloaded pickup dates stay in the local Room database on your device.",
     "s2Title": "Network requests",
-    "s2Body": "The app connects only to municipal schedule endpoints (Warszawa 19115, Ekosystem Wroclaw, EcoHarmonogram) to retrieve collection calendars and optionally checks GitHub Releases for newer APK versions.",
+    "s2Body": "The app connects to official municipal schedule servers, including Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, municipal portals, and EcoHarmonogram, plus GitHub Releases to check for newer APK versions.",
     "s3Title": "Android permissions",
-    "s3Body": "Notification and alarm permissions are used solely to deliver 19:00 day-before reminders and show a temporary progress notification while schedules sync.",
+    "s3Body": "Notification and alarm permissions deliver 19:00 day-before reminders and show a temporary progress bar while schedules sync.",
     "s4Title": "Deleting your data",
-    "s4Body": "Any saved location can be deleted in one tap inside settings. Uninstalling mOdpady removes the entire local database.",
+    "s4Body": "Any saved location deletes in one tap inside settings. Uninstalling mOdpady removes the local database.",
     "contactTitle": "Source code and contact",
     "contactBody": "Full source code is publicly available under the GPLv3 license at ancym0n/mOdpady on GitHub."
   }

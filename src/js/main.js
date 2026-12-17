@@ -2,9 +2,9 @@
   "use strict";
 
   var RELEASE_API = "https://api.github.com/repos/ancym0n/mOdpady/releases/latest";
-  var FALLBACK_TAG = "v1.0.0";
+  var FALLBACK_TAG = "v1.1.0";
   var FALLBACK_APK = "https://github.com/ancym0n/mOdpady/releases/latest/download/mOdpady.apk";
-  var CACHE_KEY = "modpady_release_cache_v1";
+  var CACHE_KEY = "modpady_release_cache_v2";
 
   var CITIES_DATA = [
     { name: "Warszawa", region: "Mazowieckie", status: "active", providerKey: "cities.providerWarsaw" },

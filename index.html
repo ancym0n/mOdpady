@@ -7,14 +7,14 @@
     <meta
       name="description"
       data-i18n-meta="meta.description"
-      content="Lekka aplikacja Android z harmonogramem wywozu śmieci offline, przypomnieniami o 19:00, widżetami i wydrukiem A4 na lodówkę. Warszawa, Wrocław, Gdańsk i ponad 6 800 gmin."
+      content="Harmonogram wywozu śmieci offline na Androida: Warszawa, Kraków, Wrocław, Gdańsk, 27 dużych miast i ponad 6 800 gmin. Widżety, alert o 19:00 i wydruk A4 na lodówkę."
     />
     <link rel="canonical" href="https://ancymon.dev/mOdpady/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="mOdpady · Harmonogram wywozu odpadów dla Polski" />
     <meta
       property="og:description"
-      content="Harmonogram wywozu śmieci offline dla Warszawy, Wrocławia, Gdańska i ponad 6 800 gmin. Widżety, przypomnienia o 19:00 i wydruk A4 na lodówkę."
+      content="Harmonogram wywozu śmieci offline dla Warszawy, Krakowa, Wrocławia, Gdańska i ponad 6 800 gmin. Widżety, alert o 19:00 oraz wydruk A4 na lodówkę."
     />
     <meta property="og:url" content="https://ancymon.dev/mOdpady/" />
     <meta property="og:image" content="https://ancymon.dev/mOdpady/src/img/og-card.png" />
@@ -38,16 +38,16 @@
       }, 4000);
     </script>
 
-    <link rel="stylesheet" href="./src/css/tokens.css" />
-    <link rel="stylesheet" href="./src/css/loader.css" />
-    <link rel="stylesheet" href="./src/css/main.css" />
-    <link rel="stylesheet" href="./src/css/sections.css" />
-    <link rel="stylesheet" href="./src/css/interactive.css" />
-    <link rel="stylesheet" href="./src/css/responsive.css" />
+    <link rel="stylesheet" href="./src/css/tokens.css?v=1.1.0" />
+    <link rel="stylesheet" href="./src/css/loader.css?v=1.1.0" />
+    <link rel="stylesheet" href="./src/css/main.css?v=1.1.0" />
+    <link rel="stylesheet" href="./src/css/sections.css?v=1.1.0" />
+    <link rel="stylesheet" href="./src/css/interactive.css?v=1.1.0" />
+    <link rel="stylesheet" href="./src/css/responsive.css?v=1.1.0" />
 
-    <script src="./src/js/i18n.js" defer></script>
-    <script src="./src/js/loader.js" defer></script>
-    <script src="./src/js/main.js" defer></script>
+    <script src="./src/js/i18n.js?v=1.1.0" defer></script>
+    <script src="./src/js/loader.js?v=1.1.0" defer></script>
+    <script src="./src/js/main.js?v=1.1.0" defer></script>
 
     <script type="application/ld+json">
       {
@@ -59,7 +59,7 @@
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
         "url": "https://ancymon.dev/mOdpady/",
         "downloadUrl": "https://github.com/ancym0n/mOdpady/releases/latest/download/mOdpady.apk",
-        "softwareVersion": "v1.0.0",
+        "softwareVersion": "v1.1.0",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -175,7 +175,7 @@
               aria-label="Najnowsze wydanie w serwisie GitHub"
               data-i18n-attr="aria-label:common.latestReleaseAria"
             >
-              <span class="release-tag tabular" data-release-version>v1.0.0</span>
+              <span class="release-tag tabular" data-release-version>v1.1.0</span>
               <span data-i18n="hero.badgeMeta">Android 8.0+ · Bez reklam</span>
             </a>
 
@@ -466,7 +466,7 @@
             <span class="section-eyebrow" data-i18n="cities.eyebrow">Zasięg w Polsce</span>
             <h2 class="section-title" data-i18n="cities.title">Sprawdź swoje miasto</h2>
             <p class="section-lead" data-i18n="cities.lead">
-              mOdpady łączy się bezpośrednio z systemami Warszawa 19115, Ekosystem Wrocław oraz bazą EcoHarmonogram (ponad 6 800 gmin i miast). Pozostałe duże miasta bez EcoHarmonogramu czekają w kolejce do wdrożenia.
+              mOdpady łączy się z systemami Warszawa 19115, Ekosystem Wrocław, ŚmiecioPlan, portalami miejskimi dla Bydgoszczy, Torunia, Lublina, Sosnowca, Gliwic i Piaseczna oraz z bazą EcoHarmonogram w ponad 6 800 gminach. Miasta publikujące skany PDF czekają na wdrożenie.
             </p>
           </div>
 
@@ -480,7 +480,7 @@
                 type="search"
                 id="city-search"
                 class="city-search-input"
-                placeholder="Wpisz miasto lub gminę, np. Warszawa, Wrocław, Gdańsk, Kraków"
+                placeholder="Wpisz miasto, np. Warszawa, Kraków, Wrocław"
                 aria-label="Szukaj miasta lub gminy"
                 data-i18n-attr="placeholder:cities.searchPlaceholder,aria-label:cities.searchAria"
               />
@@ -507,7 +507,7 @@
         <div class="container">
           <div class="section-header">
             <span class="section-eyebrow" data-i18n="highlights.eyebrow">Zbudowane na co dzień</span>
-            <h2 class="section-title" data-i18n="highlights.title">Szybko, lekko i na każdy telefon</h2>
+            <h2 class="section-title" data-i18n="highlights.title">Szybka na każdym telefonie</h2>
           </div>
 
           <div class="highlights-grid">
@@ -589,7 +589,7 @@
               <div class="faq-panel" id="faq-p1">
                 <div class="faq-panel-inner">
                   <p data-i18n="faq.a1">
-                    Tak. Po pobraniu harmonogramu terminy są zapisywane w lokalnej bazie Room na telefonie. Lista, kalendarz, widżety, przypomnienia i generator PDF działają całkowicie offline.
+                    Tak. Po pobraniu harmonogramu terminy trafiają do lokalnej bazy Room na telefonie. Lista, kalendarz, widżety, przypomnienia i generator PDF działają offline.
                   </p>
                 </div>
               </div>
@@ -605,7 +605,7 @@
               <div class="faq-panel" id="faq-p2">
                 <div class="faq-panel-inner">
                   <p data-i18n="faq.a2">
-                    Z oficjalnych miejskich interfejsów Warszawa 19115 (wraz z harmonogramami PDF), Ekosystem Wrocław oraz otwartej bazy EcoHarmonogram obsługującej ponad 6 800 polskich gmin.
+                    Z oficjalnych serwisów miejskich: Warszawa 19115 wraz z plikami PDF, Ekosystem Wrocław, ŚmiecioPlan, portale Bydgoszczy, Torunia, Lublina, Sosnowca, Gliwic i Piaseczna oraz EcoHarmonogram dla ponad 6 800 polskich gmin.
                   </p>
                 </div>
               </div>
@@ -621,7 +621,7 @@
               <div class="faq-panel" id="faq-p3">
                 <div class="faq-panel-inner">
                   <p data-i18n="faq.a3">
-                    Nie. Aplikacja nie ma kont użytkownika, reklam ani telemetrii. Zapisane adresy nie opuszczają urządzenia poza zapytaniem o sam harmonogram.
+                    Nie. Aplikacja działa bez kont, reklam i telemetrii. Zapisane adresy pozostają w pamięci telefonu, a sieć służy tylko do pobrania harmonogramu.
                   </p>
                 </div>
               </div>
