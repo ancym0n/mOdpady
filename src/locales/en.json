@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "mOdpady · Waste collection schedules across Poland",
+    "description": "Lightweight Android app with offline waste pickup schedules, 19:00 alerts, home screen widgets, and printable A4 PDF calendars. Covers Warsaw, Wroclaw, Gdansk, and over 6,800 Polish municipalities.",
+    "privacyTitle": "Privacy Policy · mOdpady",
+    "privacyDescription": "Privacy information for the mOdpady Android app. Zero user accounts, zero analytics, local device storage only."
+  },
+  "common": {
+    "brand": "mOdpady",
+    "loading": "Starting mOdpady...",
+    "downloadApk": "Download APK",
+    "watchDemo": "Watch video",
+    "openGithub": "GitHub source",
+    "backToHome": "Back to home",
+    "backToHomeAria": "Return to mOdpady home page",
+    "skipToContent": "Skip to content",
+    "skipToPolicy": "Skip to privacy policy",
+    "latestReleaseAria": "Latest release on GitHub",
+    "menuAria": "Open menu",
+    "closeMenuAria": "Close menu",
+    "langAria": "Select site language",
+    "activeStatus": "Active now",
+    "soonStatus": "Planned"
+  },
+  "nav": {
+    "demo": "Video",
+    "pdf": "A4 Print",
+    "segregation": "Sorting",
+    "cities": "Cities",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "badgePrefix": "Android release",
+    "badgeMeta": "Android 8.0+ · Ad-free",
+    "titleLead": "Waste pickups",
+    "titleAccent": "always at hand.",
+    "subtitle": "Check upcoming collection dates even without a network connection. Save multiple addresses, get a 19:00 reminder the evening before, and print a clean A4 schedule for your fridge.",
+    "trustOffline": "Works 100% offline",
+    "trustNoAds": "Zero ads or accounts",
+    "trustCoverage": "6,800+ municipalities",
+    "trustOpen": "Open source GPLv3"
+  },
+  "phone": {
+    "subtitle": "Gdansk · Wroclaw",
+    "tabAll": "All",
+    "tabHome": "Home",
+    "tabWroclaw": "Wroclaw",
+    "viewList": "List",
+    "viewCalendar": "Calendar",
+    "alertTitle": "Pickup tomorrow · Home",
+    "alertBody": "Plastic & metal, Paper",
+    "alertTime": "19:00",
+    "nearestBadge": "Next",
+    "tomorrow": "Tomorrow",
+    "inThreeDays": "In 3 days",
+    "homeLabel": "Home",
+    "homeMeta": "Dluga 1, Gdansk · Thu, 27 Nov · 07:00",
+    "wroclawLabel": "Wroclaw",
+    "wroclawMeta": "Swidnicka 12, Wroclaw · Sat, 29 Nov",
+    "monthTitle": "November",
+    "pdfBar": "Print A4 fridge sheet",
+    "calLegendNext": "Tomorrow · Home",
+    "calLegendLater": "In 3 days · Wroclaw"
+  },
+  "demo": {
+    "eyebrow": "App preview",
+    "title": "See it in motion",
+    "lead": "A short walkthrough of the main schedule screen, 19:00 reminder, A4 fridge sheet builder, and four-language UI.",
+    "playAria": "Play demo video",
+    "pauseAria": "Pause video",
+    "muteAria": "Mute audio",
+    "unmuteAria": "Unmute audio",
+    "fullscreenAria": "Fullscreen",
+    "seekAria": "Seek video",
+    "statusReady": "1080p · 60 fps",
+    "statusPlaying": "Playing",
+    "statusPaused": "Paused"
+  },
+  "pdf": {
+    "eyebrow": "A4 Fridge Print",
+    "title": "Shape the sheet your way",
+    "lead": "Before exporting a PDF inside the app, pick the address layout, sort order, and print size. The preview updates immediately.",
+    "groupLayout": "Location layout",
+    "layoutSeparate": "Separate pages",
+    "layoutCombined": "Combined list",
+    "groupSort": "Entry order",
+    "sortByDate": "By date",
+    "sortByFraction": "By fraction",
+    "groupScale": "Print scale",
+    "scaleStandard": "Standard",
+    "scaleLarge": "Large",
+    "sheetSub": "Offline printable A4 schedule",
+    "sheetHeaderSeparate": "Page 1 of 2 · Home · Dluga 1, Gdansk",
+    "sheetHeaderCombined": "Page 1 of 1 · Home & Wroclaw combined",
+    "sheetCaption": "Crisp black ink on white A4 paper. Legible even on an older home printer."
+  },
+  "seg": {
+    "eyebrow": "Sorting rules",
+    "title": "Five bins without guessing",
+    "lead": "Tap any fraction to inspect the exact rules straight from the app database.",
+    "putInTitle": "Put in",
+    "doNotPutInTitle": "Do not put in",
+    "fractions": {
+      "mt": {
+        "name": "Plastic & metal",
+        "container": "Yellow bin or bag",
+        "putIn": [
+          "Crushed PET plastic bottles and caps",
+          "Yogurt, cosmetics, and household detergent containers",
+          "Milk and juice cartons (Tetra Pak)",
+          "Aluminum cans, bottle caps, lids, and aluminum foil",
+          "Plastic shopping bags and wrapping film"
+        ],
+        "doNotPutIn": [
+          "Containers with leftover medicine or paint",
+          "Batteries, accumulators, and small electronics",
+          "Car parts and construction foam (styrofoam)",
+          "Dirty motor oil containers"
+        ]
+      },
+      "op": {
+        "name": "Paper",
+        "container": "Blue bin or bag",
+        "putIn": [
+          "Newspapers, magazines, flyers, and catalogs",
+          "Clean cardboard boxes and corrugated board",
+          "Notebooks, books, and office paper",
+          "Paper bags and clean paper packaging"
+        ],
+        "doNotPutIn": [
+          "Greasy or wet paper (e.g. soiled pizza boxes)",
+          "Paper towels and used hygiene tissues",
+          "Milk and juice cartons (put in yellow bin)",
+          "Thermal receipts and card terminal slips"
+        ]
+      },
+      "os": {
+        "name": "Glass",
+        "container": "Green bin or bag",
+        "putIn": [
+          "Empty glass beverage and food bottles",
+          "Glass jars without metal lids (no need to wash, just empty)",
+          "Glass cosmetic bottles and jars",
+          "Clear and colored glass together"
+        ],
+        "doNotPutIn": [
+          "Ceramics, porcelain, stoneware, and flower pots",
+          "Drinking glasses, crystal, light bulbs, and fluorescent tubes",
+          "Window panes, mirrors, and ovenproof glassware",
+          "Medicine vials and thermometers"
+        ]
+      },
+      "bk": {
+        "name": "Bio",
+        "container": "Brown bin",
+        "putIn": [
+          "Vegetable and fruit peels and scraps",
+          "Coffee grounds and tea leaves (without plastic bags)",
+          "Eggshells and stale bread",
+          "Wilted cut flowers and small houseplants"
+        ],
+        "doNotPutIn": [
+          "Meat, bones, fish bones, and animal fats",
+          "Soil, stones, and fireplace ash",
+          "Pet waste and cat litter",
+          "Plastic bags (dispose loose or in a paper bag)"
+        ]
+      },
+      "zm": {
+        "name": "Mixed",
+        "container": "Black bin",
+        "putIn": [
+          "Meat, bones, and dairy leftovers",
+          "Used paper towels, tissues, and receipts",
+          "Soiled or greasy paper packaging",
+          "Broken drinking glasses, porcelain, diapers, and vacuum dust"
+        ],
+        "doNotPutIn": [
+          "Recyclables: paper, glass, plastic, and metal",
+          "Medicines, batteries, and electronics (use drop-off point or pharmacy)",
+          "Construction rubble, tires, and paints"
+        ]
+      }
+    }
+  },
+  "cities": {
+    "eyebrow": "Coverage in Poland",
+    "title": "Check your city",
+    "lead": "mOdpady connects directly to Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, municipal portals (Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, Piaseczno), and EcoHarmonogram (over 6,800 cities and gminas). Scanned PDF-only cities remain planned.",
+    "searchPlaceholder": "Type a city or gmina, e.g. Warszawa, Krakow, Wroclaw, Gdansk",
+    "searchAria": "Search city or municipality",
+    "filterAll": "All",
+    "filterActive": "Active now",
+    "filterSoon": "Planned",
+    "ecoBannerTitle": "Over 6,800 gminas via EcoHarmonogram",
+    "ecoBannerBody": "If your municipality publishes pickup dates in EcoHarmonogram, address search in the app resolves it automatically.",
+    "emptyTitle": "Do not see that city in the highlight list",
+    "emptyBody": "Search your exact address directly inside the Android app. The full catalog spans over 6,800 Polish municipalities.",
+    "providerWarsaw": "Warszawa 19115 + PDF parser",
+    "providerWroclaw": "Ekosystem Wroclaw",
+    "providerEco": "EcoHarmonogram",
+    "providerSmiecioPlan": "Municipal portal · SmiecioPlan",
+    "providerMunicipal": "Direct municipal portal",
+    "providerSoon": "PDF only · planned"
+  },
+  "highlights": {
+    "eyebrow": "Built for daily use",
+    "title": "Fast, light, and steady on every phone",
+    "card1Title": "Home screen widgets",
+    "card1Body": "Compact and medium widgets display the next collection date directly from local storage without launching the app.",
+    "card2Title": "19:00 evening reminders",
+    "card2Body": "Configure day-before alerts per saved address. Background sync shows only a progress bar and disappears when finished.",
+    "card3Title": "GitHub self-updates",
+    "card3Body": "Checks the latest GitHub release on startup and lets you install verified APK updates while keeping saved addresses intact.",
+    "card4Title": "Four built-in languages",
+    "card4Body": "Complete translations for interface labels, weekday names, and sorting guides in Polish, English, Ukrainian, and Turkish."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Key details",
+    "q1": "Does mOdpady work without an internet connection?",
+    "a1": "Yes. Once downloaded, schedules are stored in a local Room database on your phone. Lists, calendar view, widgets, reminders, and A4 PDF export work completely offline.",
+    "q2": "Where do pickup schedules come from?",
+    "a2": "From official municipal sources including Warszawa 19115 (plus municipal PDF schedules), Ekosystem Wroclaw, and EcoHarmonogram covering over 6,800 Polish municipalities.",
+    "q3": "Does the app collect personal data or GPS location?",
+    "a3": "No. There are zero user accounts, zero ads, and zero analytics. Saved addresses stay on the device and only query schedule endpoints.",
+    "q4": "Which Android versions are supported?",
+    "a4": "Android 8.0 Oreo and newer (API 26+), including current Android 15 devices."
+  },
+  "footer": {
+    "tagline": "Waste collection schedules with zero ads and zero tracking.",
+    "privacy": "Privacy Policy",
+    "source": "GitHub Repository",
+    "releases": "APK Releases",
+    "llms": "llms.txt",
+    "license": "GPLv3 License · Android 8.0+"
+  },
+  "privacy": {
+    "eyebrow": "Privacy",
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "intro": "mOdpady is an open-source Android application provided without user accounts, advertisements, or tracking libraries.",
+    "s1Title": "Data stored on device",
+    "s1Body": "Saved street addresses, custom location labels (such as Home or Work), reminder preferences, and downloaded pickup dates are stored exclusively in the local Room database on your device.",
+    "s2Title": "Network requests",
+    "s2Body": "The app connects only to municipal schedule endpoints (Warszawa 19115, Ekosystem Wroclaw, EcoHarmonogram) to retrieve collection calendars and optionally checks GitHub Releases for newer APK versions.",
+    "s3Title": "Android permissions",
+    "s3Body": "Notification and alarm permissions are used solely to deliver 19:00 day-before reminders and show a temporary progress notification while schedules sync.",
+    "s4Title": "Deleting your data",
+    "s4Body": "Any saved location can be deleted in one tap inside settings. Uninstalling mOdpady removes the entire local database.",
+    "contactTitle": "Source code and contact",
+    "contactBody": "Full source code is publicly available under the GPLv3 license at ancym0n/mOdpady on GitHub."
+  }
+}

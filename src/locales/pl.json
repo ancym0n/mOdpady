@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "mOdpady · Harmonogram wywozu odpadów dla Polski",
+    "description": "Lekka aplikacja Android z harmonogramem wywozu śmieci offline, przypomnieniami o 19:00, widżetami i wydrukiem A4 na lodówkę. Warszawa, Wrocław, Gdańsk i ponad 6 800 gmin.",
+    "privacyTitle": "Polityka prywatności · mOdpady",
+    "privacyDescription": "Informacja o prywatności aplikacji mOdpady. Brak kont, brak analityki, lokalne przechowywanie zapisanych adresów."
+  },
+  "common": {
+    "brand": "mOdpady",
+    "loading": "Uruchamianie mOdpady...",
+    "downloadApk": "Pobierz APK",
+    "watchDemo": "Zobacz wideo",
+    "openGithub": "Kod na GitHubie",
+    "backToHome": "Wróć na stronę główną",
+    "backToHomeAria": "Powrót do strony głównej mOdpady",
+    "skipToContent": "Przejdź do treści",
+    "skipToPolicy": "Przejdź do polityki prywatności",
+    "latestReleaseAria": "Najnowsze wydanie w serwisie GitHub",
+    "menuAria": "Otwórz menu",
+    "closeMenuAria": "Zamknij menu",
+    "langAria": "Wybierz język strony",
+    "activeStatus": "Działa teraz",
+    "soonStatus": "Planowane"
+  },
+  "nav": {
+    "demo": "Wideo",
+    "pdf": "Wydruk A4",
+    "segregation": "Segregacja",
+    "cities": "Miasta",
+    "faq": "Pytania"
+  },
+  "hero": {
+    "badgePrefix": "Wydanie Android",
+    "badgeMeta": "Android 8.0+ · Bez reklam",
+    "titleLead": "Wywóz śmieci",
+    "titleAccent": "zawsze pod ręką.",
+    "subtitle": "Sprawdzisz najbliższe terminy odbioru nawet bez internetu. Zapisujesz dowolne adresy, dostajesz alert o 19:00 dzień wcześniej i drukujesz czysty harmonogram A4 na lodówkę.",
+    "trustOffline": "Działa 100% offline",
+    "trustNoAds": "Zero reklam i kont",
+    "trustCoverage": "6 800+ gmin i miast",
+    "trustOpen": "Kod otwarty GPLv3"
+  },
+  "phone": {
+    "subtitle": "Gdańsk · Wrocław",
+    "tabAll": "Wszystkie",
+    "tabHome": "Dom",
+    "tabWroclaw": "Wrocław",
+    "viewList": "Lista",
+    "viewCalendar": "Kalendarz",
+    "alertTitle": "Jutro wywóz · Dom",
+    "alertBody": "Plastik i metal, Papier",
+    "alertTime": "19:00",
+    "nearestBadge": "Najbliżej",
+    "tomorrow": "Jutro",
+    "inThreeDays": "Za 3 dni",
+    "homeLabel": "Dom",
+    "homeMeta": "Długa 1, Gdańsk · Czw, 27 lis · 07:00",
+    "wroclawLabel": "Wrocław",
+    "wroclawMeta": "Świdnicka 12, Wrocław · Sob, 29 lis",
+    "monthTitle": "Listopad",
+    "pdfBar": "Wydruk na lodówkę A4",
+    "calLegendNext": "Jutro · Dom",
+    "calLegendLater": "Za 3 dni · Wrocław"
+  },
+  "demo": {
+    "eyebrow": "Prezentacja aplikacji",
+    "title": "Zobacz, jak działa na telefonie",
+    "lead": "Krótki pokaz ekranu głównego, widżetu 19:00, edytora wydruku A4 na lodówkę i czterech wersji językowych.",
+    "playAria": "Odtwórz film demonstracyjny",
+    "pauseAria": "Wstrzymaj odtwarzanie",
+    "muteAria": "Wycisz dźwięk",
+    "unmuteAria": "Włącz dźwięk",
+    "fullscreenAria": "Pełny ekran",
+    "seekAria": "Przewiń film",
+    "statusReady": "1080p · 60 kl./s",
+    "statusPlaying": "Odtwarzanie",
+    "statusPaused": "Wstrzymano"
+  },
+  "pdf": {
+    "eyebrow": "Wydruk na lodówkę A4",
+    "title": "Ułóż kartkę dokładnie po swojemu",
+    "lead": "Zanim wygenerujesz PDF w aplikacji, wybierz układ adresów, sortowanie i rozmiar czcionki. Podgląd zmienia się natychmiast.",
+    "groupLayout": "Układ lokalizacji",
+    "layoutSeparate": "Osobne strony",
+    "layoutCombined": "Wspólna lista",
+    "groupSort": "Kolejność wpisów",
+    "sortByDate": "Według daty",
+    "sortByFraction": "Według frakcji",
+    "groupScale": "Rozmiar druku",
+    "scaleStandard": "Standard",
+    "scaleLarge": "Duży",
+    "sheetSub": "Arkusz A4 do druku offline",
+    "sheetHeaderSeparate": "Strona 1 z 2 · Dom · Długa 1, Gdańsk",
+    "sheetHeaderCombined": "Strona 1 z 1 · Dom i Wrocław razem",
+    "sheetCaption": "Czysta czerń na białym papierze A4. Czytelna nawet na starszej drukarce."
+  },
+  "seg": {
+    "eyebrow": "Zasady segregacji",
+    "title": "Pięć pojemników bez zgadywania",
+    "lead": "Dotknij frakcji, aby sprawdzić dokładne zasady wrzucania prosto z bazy aplikacji.",
+    "putInTitle": "Wrzucaj",
+    "doNotPutInTitle": "Nie wrzucaj",
+    "fractions": {
+      "mt": {
+        "name": "Plastik i metal",
+        "container": "Żółty pojemnik lub worek",
+        "putIn": [
+          "Zgniecione butelki plastikowe PET i nakrętki",
+          "Opakowania po jogurtach, kosmetykach i chemii",
+          "Kartony po mleku i sokach (Tetra Pak)",
+          "Puszki aluminiowe, kapsle, zakrętki i folia aluminiowa",
+          "Torby, reklamówki i worki foliowe"
+        ],
+        "doNotPutIn": [
+          "Opakowania z resztkami leków lub farb",
+          "Baterie, akumulatory i drobna elektronika",
+          "Części samochodowe i styropian budowlany",
+          "Brudne opakowania po olejach silnikowych"
+        ]
+      },
+      "op": {
+        "name": "Papier",
+        "container": "Niebieski pojemnik lub worek",
+        "putIn": [
+          "Gazety, czasopisma, ulotki i katalogi",
+          "Czyste pudełka kartonowe i tektura falista",
+          "Zeszyty, książki i papier biurowy",
+          "Torby papierowe i opakowania z papieru"
+        ],
+        "doNotPutIn": [
+          "Zatłuszczony lub mokry papier (np. po pizzy)",
+          "Ręczniki papierowe i zużyte chusteczki higieniczne",
+          "Kartony po mleku i sokach (wrzuć do żółtego pojemnika)",
+          "Paragony i wydruki z terminala (papier termiczny)"
+        ]
+      },
+      "os": {
+        "name": "Szkło",
+        "container": "Zielony pojemnik lub worek",
+        "putIn": [
+          "Puste butelki szklane po napojach i żywności",
+          "Słoiki bez zakrętek (wystarczy opróżnić, nie trzeba myć)",
+          "Szklane opakowania po kosmetykach",
+          "Szkło bezbarwne i kolorowe razem"
+        ],
+        "doNotPutIn": [
+          "Ceramika, porcelana, fajans i doniczki",
+          "Szklanki, kieliszki, żarówki i świetlówki",
+          "Szyby okienne, lustra i naczynia żaroodporne",
+          "Opakowania po lekach i termometry"
+        ]
+      },
+      "bk": {
+        "name": "Bio",
+        "container": "Brązowy pojemnik",
+        "putIn": [
+          "Obierki i resztki warzyw oraz owoców",
+          "Fusy po kawie i herbacie (bez plastikowych torebek)",
+          "Skorupki jajek i czerstwe pieczywo",
+          "Zwiędłe kwiaty cięte i drobne rośliny doniczkowe"
+        ],
+        "doNotPutIn": [
+          "Mięso, kości, ości i tłuszcze zwierzęce",
+          "Ziemia, kamienie i popiół z kominka",
+          "Odchody zwierząt i żwirek z kuwety",
+          "Worki foliowe (wyrzucaj luzem lub w worku papierowym)"
+        ]
+      },
+      "zm": {
+        "name": "Zmieszane",
+        "container": "Czarny pojemnik",
+        "putIn": [
+          "Resztki mięsa, kości i nabiału",
+          "Zużyte ręczniki papierowe, chusteczki i paragony",
+          "Zabrudzone i zatłuszczone opakowania z papieru",
+          "Zbite naczynia, porcelana, pieluchy i kurz z odkurzacza"
+        ],
+        "doNotPutIn": [
+          "Surowce do segregacji: papier, szkło, plastik i metal",
+          "Leki, baterie i elektroodpady (oddaj do PSZOK-u lub apteki)",
+          "Gruz budowlany, opony i farby"
+        ]
+      }
+    }
+  },
+  "cities": {
+    "eyebrow": "Zasięg w Polsce",
+    "title": "Sprawdź swoje miasto",
+    "lead": "mOdpady łączy się bezpośrednio z systemami Warszawa 19115, Ekosystem Wrocław, ŚmiecioPlan, portalami miejskimi (Bydgoszcz, Toruń, Lublin, Sosnowiec, Gliwice, Piaseczno) oraz bazą EcoHarmonogram (ponad 6 800 gmin i miast). Miasta oparte wyłącznie o skanowane PDF czekają na wdrożenie.",
+    "searchPlaceholder": "Wpisz miasto lub gminę, np. Warszawa, Kraków, Wrocław, Gdańsk",
+    "searchAria": "Szukaj miasta lub gminy",
+    "filterAll": "Wszystkie",
+    "filterActive": "Działa teraz",
+    "filterSoon": "Planowane",
+    "ecoBannerTitle": "Ponad 6 800 gmin przez EcoHarmonogram",
+    "ecoBannerBody": "Jeśli Twoja gmina publikuje dane w systemie EcoHarmonogram, aplikacja znajdzie ją automatycznie w wyszukiwarce adresów.",
+    "emptyTitle": "Nie widzisz tego miasta na krótkiej liście",
+    "emptyBody": "Wpisz dokładny adres bezpośrednio w aplikacji. Wyszukiwarka przeszukuje pełny katalog ponad 6 800 gmin w EcoHarmonogramie.",
+    "providerWarsaw": "Warszawa 19115 + parser PDF",
+    "providerWroclaw": "Ekosystem Wrocław",
+    "providerEco": "EcoHarmonogram",
+    "providerSmiecioPlan": "Portal miejski · ŚmiecioPlan",
+    "providerMunicipal": "Bezpośredni portal miejski",
+    "providerSoon": "Wyłącznie PDF · planowane"
+  },
+  "highlights": {
+    "eyebrow": "Zbudowane na co dzień",
+    "title": "Szybko, lekko i na każdy telefon",
+    "card1Title": "Widżety na ekran główny",
+    "card1Body": "Kompaktowy i średni widżet pokazują najbliższy odbiór prosto z lokalnej bazy, z odświeżaniem bez otwierania aplikacji.",
+    "card2Title": "Powiadomienia o 19:00",
+    "card2Body": "Alerty na dzień przed odbiorem ustawiasz osobno dla każdego adresu. Synchronizacja w tle pokazuje wyłącznie pasek postępu i znika po zakończeniu.",
+    "card3Title": "Aktualizacje z GitHuba",
+    "card3Body": "Aplikacja przy starcie sprawdza najnowsze wydanie na GitHubie i pobiera sprawdzoną aktualizację APK z zachowaniem zapisanych adresów.",
+    "card4Title": "Cztery języki na pokładzie",
+    "card4Body": "Pełne tłumaczenie interfejsu, dni tygodnia i zasad segregacji na polski, angielski, ukraiński oraz turecki."
+  },
+  "faq": {
+    "eyebrow": "Częste pytania",
+    "title": "Najważniejsze szczegóły",
+    "q1": "Czy mOdpady działa bez dostępu do internetu?",
+    "a1": "Tak. Po pobraniu harmonogramu terminy są zapisywane w lokalnej bazie Room na telefonie. Lista, kalendarz, widżety, przypomnienia i generator PDF działają całkowicie offline.",
+    "q2": "Skąd pochodzą terminy wywozu?",
+    "a2": "Z oficjalnych miejskich interfejsów Warszawa 19115 (wraz z harmonogramami PDF), Ekosystem Wrocław oraz otwartej bazy EcoHarmonogram obsługującej ponad 6 800 polskich gmin.",
+    "q3": "Czy aplikacja zbiera dane osobowe lub lokalizację GPS?",
+    "a3": "Nie. Aplikacja nie ma kont użytkownika, reklam ani telemetrii. Zapisane adresy nie opuszczają urządzenia poza zapytaniem o sam harmonogram.",
+    "q4": "Na jakim Androidzie działa mOdpady?",
+    "a4": "Od Androida 8.0 Oreo wzwyż (API 26+), w tym na najnowszych urządzeniach z Androidem 15."
+  },
+  "footer": {
+    "tagline": "Harmonogram wywozu odpadów bez reklam i śledzenia.",
+    "privacy": "Polityka prywatności",
+    "source": "Repozytorium GitHub",
+    "releases": "Wydania APK",
+    "llms": "llms.txt",
+    "license": "Licencja GPLv3 · Android 8.0+"
+  },
+  "privacy": {
+    "eyebrow": "Prywatność",
+    "title": "Polityka prywatności",
+    "updated": "Ostatnia aktualizacja: grudzień 2026",
+    "intro": "mOdpady to otwarta aplikacja dla systemu Android udostępniana bez kont użytkowników, bez reklam i bez modułów śledzących.",
+    "s1Title": "Jakie dane zapisujemy",
+    "s1Body": "Wpisane adresy, własne nazwy lokalizacji (np. Dom lub Praca), ustawienia przypomnień i pobrane terminy odbioru są zapisywane wyłącznie w lokalnej pamięci urządzenia w bazie Room.",
+    "s2Title": "Połączenia sieciowe",
+    "s2Body": "Aplikacja łączy się wyłącznie z oficjalnymi serwisami harmonogramów (Warszawa 19115, Ekosystem Wrocław, EcoHarmonogram) w celu pobrania terminów wywozu oraz opcjonalnie z serwisem GitHub w celu sprawdzenia nowej wersji APK.",
+    "s3Title": "Uprawnienia Androida",
+    "s3Body": "Uprawnienia do powiadomień i alarmów służą wyłącznie do wyświetlania przypomnień o odbiorze o 19:00 oraz paska postępu podczas pobierania danych.",
+    "s4Title": "Usunięcie danych",
+    "s4Body": "Każdą lokalizację można usunąć jednym dotknięciem w ustawieniach aplikacji. Odinstalowanie mOdpady usuwa całą lokalną bazę danych.",
+    "contactTitle": "Kod źródłowy i kontakt",
+    "contactBody": "Pełny kod źródłowy aplikacji jest publiczny na licencji GPLv3 w repozytorium ancym0n/mOdpady w serwisie GitHub."
+  }
+}

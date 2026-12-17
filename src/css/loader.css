@@ -1,0 +1,184 @@
+/* Porcelain splash overlay matching Android LaunchSplashOverlay.kt */
+
+html.is-booting {
+  overflow: hidden;
+}
+
+html.is-booting .hero-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+
+body.is-ready .hero-reveal {
+  animation: heroEnter 520ms var(--ease-spring) both;
+}
+
+body.is-ready .hero-reveal[data-delay="1"] { animation-delay: 40ms; }
+body.is-ready .hero-reveal[data-delay="2"] { animation-delay: 95ms; }
+body.is-ready .hero-reveal[data-delay="3"] { animation-delay: 145ms; }
+body.is-ready .hero-reveal[data-delay="4"] { animation-delay: 195ms; }
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 420ms var(--ease-spring), transform 420ms var(--ease-spring), visibility 420ms linear;
+}
+
+html:not(.is-booting) #loader {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.02);
+  pointer-events: none;
+}
+
+#loader[hidden] {
+  display: none;
+}
+
+.loader-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 28px;
+  text-align: center;
+}
+
+.loader-icon-wrap {
+  position: relative;
+  width: 88px;
+  height: 88px;
+  animation: logoPop 540ms var(--ease-spring) both;
+}
+
+@keyframes logoPop {
+  from {
+    opacity: 0;
+    transform: scale(0.84) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.loader-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.loader-tile {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tilePulse 1.6s ease-in-out infinite;
+}
+
+.loader-tile-1 { animation-delay: 0ms; }
+.loader-tile-2 { animation-delay: 90ms; }
+.loader-tile-3 { animation-delay: 180ms; }
+.loader-tile-4 { animation-delay: 270ms; }
+.loader-tile-5 { animation-delay: 360ms; }
+.loader-tile-6 { animation-delay: 450ms; }
+
+@keyframes tilePulse {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.96);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+.loader-check {
+  stroke-dasharray: 18;
+  stroke-dashoffset: 18;
+  animation: checkDraw 620ms 220ms var(--ease-spring) forwards;
+}
+
+@keyframes checkDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.loader-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.loader-brand-m {
+  color: var(--crimson);
+}
+
+.loader-bar {
+  width: 156px;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--border);
+  overflow: hidden;
+}
+
+.loader-bar > span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--crimson), var(--crimson-vivid));
+  transform-origin: left center;
+  transform: scaleX(var(--progress, 0.22));
+  transition: transform 280ms var(--ease-spring);
+}
+
+.loader-text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-icon-wrap,
+  .loader-tile,
+  .loader-check,
+  body.is-ready .hero-reveal {
+    animation: none !important;
+  }
+  .loader-check {
+    stroke-dashoffset: 0;
+  }
+  html.is-booting .hero-reveal {
+    opacity: 1;
+    transform: none;
+  }
+  #loader,
+  .loader-bar > span {
+    transition: none;
+  }
+}

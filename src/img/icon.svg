@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" fill="none">
+  <defs>
+    <linearGradient id="headGrad" x1="10" y1="12" x2="78" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D81D3D" />
+      <stop offset="100%" stop-color="#C41230" />
+    </linearGradient>
+    <filter id="cardShadow" x="4" y="6" width="80" height="80" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1E2430" flood-opacity="0.10" />
+    </filter>
+  </defs>
+  <rect x="10" y="10" width="68" height="68" rx="18" fill="#FFFFFF" stroke="#E4E6EE" stroke-width="1.5" filter="url(#cardShadow)" />
+  <path d="M10.75 28C10.75 18.4731 18.4731 10.75 28 10.75H60C69.5269 10.75 77.25 18.4731 77.25 28V31H10.75V28Z" fill="url(#headGrad)" />
+  <rect x="27" y="6" width="6" height="10" rx="3" fill="#2B303A" />
+  <rect x="55" y="6" width="6" height="10" rx="3" fill="#2B303A" />
+  <rect x="20" y="39" width="13" height="11" rx="3.5" fill="#ECEEF4" />
+  <rect x="37.5" y="39" width="13" height="11" rx="3.5" fill="#ECEEF4" />
+  <rect x="55" y="39" width="13" height="11" rx="3.5" fill="#ECEEF4" />
+  <rect x="20" y="55" width="13" height="11" rx="3.5" fill="#ECEEF4" />
+  <rect x="37.5" y="55" width="13" height="11" rx="3.5" fill="#ECEEF4" />
+  <rect x="54.5" y="54.5" width="14" height="12" rx="4" fill="#D81D3D" />
+  <path d="M58 60.5L60.4 63L65 58" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

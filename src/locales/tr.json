@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "title": "mOdpady · Polonya atık toplama takvimi",
+    "description": "Çevrimdışı atık toplama takvimi, saat 19:00 hatırlatmaları, ana ekran widget'ları ve yazdırılabilir A4 PDF takvimi sunan hafif Android uygulaması. Varşova, Wroclaw, Gdansk ve 6.800'den fazla belediye.",
+    "privacyTitle": "Gizlilik Politikası · mOdpady",
+    "privacyDescription": "mOdpady Android uygulaması gizlilik bilgisi. Kullanıcı hesabı yok, analiz yok, veriler yalnızca cihazınızda saklanır."
+  },
+  "common": {
+    "brand": "mOdpady",
+    "loading": "mOdpady başlatılıyor...",
+    "downloadApk": "APK indir",
+    "watchDemo": "Videoyu izle",
+    "openGithub": "GitHub kodu",
+    "backToHome": "Ana sayfaya dön",
+    "backToHomeAria": "mOdpady ana sayfasına dön",
+    "skipToContent": "İçeriğe geç",
+    "skipToPolicy": "Gizlilik politikasına geç",
+    "latestReleaseAria": "GitHub üzerindeki son sürüm",
+    "menuAria": "Menüyü aç",
+    "closeMenuAria": "Menüyü kapat",
+    "langAria": "Site dilini seç",
+    "activeStatus": "Şu an aktif",
+    "soonStatus": "Planlandı"
+  },
+  "nav": {
+    "demo": "Video",
+    "pdf": "A4 Yazdır",
+    "segregation": "Ayrıştırma",
+    "cities": "Şehirler",
+    "faq": "SSS"
+  },
+  "hero": {
+    "badgePrefix": "Android sürümü",
+    "badgeMeta": "Android 8.0+ · Reklamsız",
+    "titleLead": "Atık toplama",
+    "titleAccent": "her zaman elinizin altında.",
+    "subtitle": "Yaklaşan toplama günlerini internet olmadan bile kontrol edin. Birden fazla adres kaydedin, bir gün önce saat 19:00'da hatırlatma alın ve buzdolabınız için temiz bir A4 takvim yazdırın.",
+    "trustOffline": "%100 çevrimdışı çalışır",
+    "trustNoAds": "Reklam ve hesap yok",
+    "trustCoverage": "6.800+ belediye",
+    "trustOpen": "Açık kaynak GPLv3"
+  },
+  "phone": {
+    "subtitle": "Gdansk · Wroclaw",
+    "tabAll": "Tümü",
+    "tabHome": "Ev",
+    "tabWroclaw": "Wroclaw",
+    "viewList": "Liste",
+    "viewCalendar": "Takvim",
+    "alertTitle": "Yarın toplama · Ev",
+    "alertBody": "Plastik ve metal, Kağıt",
+    "alertTime": "19:00",
+    "nearestBadge": "En yakın",
+    "tomorrow": "Yarın",
+    "inThreeDays": "3 gün sonra",
+    "homeLabel": "Ev",
+    "homeMeta": "Dluga 1, Gdansk · Per, 27 Kas · 07:00",
+    "wroclawLabel": "Wroclaw",
+    "wroclawMeta": "Swidnicka 12, Wroclaw · Cmt, 29 Kas",
+    "monthTitle": "Kasım",
+    "pdfBar": "Buzdolabı için A4 yazdır",
+    "calLegendNext": "Yarın · Ev",
+    "calLegendLater": "3 gün sonra · Wroclaw"
+  },
+  "demo": {
+    "eyebrow": "Uygulama önizlemesi",
+    "title": "Telefonda nasıl çalıştığını görün",
+    "lead": "Ana takvim ekranı, 19:00 hatırlatması, A4 yazdırılabilir sayfa düzenleyicisi ve dört dil seçeneğinin kısa tanıtımı.",
+    "playAria": "Tanıtım videosunu oynat",
+    "pauseAria": "Duraklat",
+    "muteAria": "Sesi kapat",
+    "unmuteAria": "Sesi aç",
+    "fullscreenAria": "Tam ekran",
+    "seekAria": "Videoda atla",
+    "statusReady": "1080p · 60 fps",
+    "statusPlaying": "Oynatılıyor",
+    "statusPaused": "Duraklatıldı"
+  },
+  "pdf": {
+    "eyebrow": "A4 Buzdolabı Baskısı",
+    "title": "Sayfayı kendi düzeninize göre kurun",
+    "lead": "Uygulamada PDF oluşturmadan önce adres düzenini, sıralamayı ve yazı boyutunu seçin. Önizleme anında güncellenir.",
+    "groupLayout": "Adres düzeni",
+    "layoutSeparate": "Ayrı sayfalar",
+    "layoutCombined": "Tek liste",
+    "groupSort": "Kayıt sırası",
+    "sortByDate": "Tarihe göre",
+    "sortByFraction": "Atık türüne göre",
+    "groupScale": "Yazı boyutu",
+    "scaleStandard": "Standart",
+    "scaleLarge": "Büyük",
+    "sheetSub": "Çevrimdışı yazdırılabilir A4 sayfa",
+    "sheetHeaderSeparate": "Sayfa 1 / 2 · Ev · Dluga 1, Gdansk",
+    "sheetHeaderCombined": "Sayfa 1 / 1 · Ev ve Wroclaw birlikte",
+    "sheetCaption": "Beyaz A4 kağıtta net siyah baskı. Eski ev yazıcılarında bile rahat okunur."
+  },
+  "seg": {
+    "eyebrow": "Ayrıştırma kuralları",
+    "title": "Tahmin etmeden beş konteyner",
+    "lead": "Doğrudan uygulama veritabanındaki kuralları görmek için bir atık türüne dokunun.",
+    "putInTitle": "Atılacaklar",
+    "doNotPutInTitle": "Atılmayacaklar",
+    "fractions": {
+      "mt": {
+        "name": "Plastik ve metal",
+        "container": "Sarı konteyner veya poşet",
+        "putIn": [
+          "Ezilmiş PET plastik şişeler ve kapakları",
+          "Yoğurt, kozmetik ve temizlik ürünü kapları",
+          "Süt ve meyve suyu kartonları (Tetra Pak)",
+          "Alüminyum kutular, kapaklar ve alüminyum folyo",
+          "Alışveriş poşetleri ve ambalaj naylonu"
+        ],
+        "doNotPutIn": [
+          "İçinde ilaç veya boya kalıntısı bulunan kaplar",
+          "Piller, aküler ve küçük elektronik cihazlar",
+          "Oto parçaları ve inşaat straforu",
+          "Kirli motor yağı bidonları"
+        ]
+      },
+      "op": {
+        "name": "Kağıt",
+        "container": "Mavi konteyner veya poşet",
+        "putIn": [
+          "Gazeteler, dergiler, broşürler ve kataloglar",
+          "Temiz karton kutular ve oluklu mukavva",
+          "Defterler, kitaplar ve ofis kağıtları",
+          "Kağıt poşetler ve temiz kağıt ambalajlar"
+        ],
+        "doNotPutIn": [
+          "Yağlı veya ıslak kağıt (örn. pizza kutusu)",
+          "Kağıt havlular ve kullanılmış mendiller",
+          "Süt ve meyve suyu kartonları (sarı kutuya atın)",
+          "Yazar kasa fişleri (termal kağıt)"
+        ]
+      },
+      "os": {
+        "name": "Cam",
+        "container": "Yeşil konteyner veya poşet",
+        "putIn": [
+          "Boş cam içecek ve gıda şişeleri",
+          "Kapaksız cam kavanozlar (yıkamaya gerek yok, boşaltmanız yeterli)",
+          "Cam kozmetik şişe ve kavanozları",
+          "Renkli ve şeffaf camlar birlikte"
+        ],
+        "doNotPutIn": [
+          "Seramik, porselen, fayans ve çiçek saksıları",
+          "Su ve kadeh bardakları, ampuller ve floresanlar",
+          "Pencere camı, ayna ve ısıya dayanıklı borcam",
+          "İlaç şişeleri ve termometreler"
+        ]
+      },
+      "bk": {
+        "name": "Biyoatık",
+        "container": "Kahverengi konteyner",
+        "putIn": [
+          "Sebze ve meyve kabukları ile artıkları",
+          "Kahve telvesi ve çay posası (plastik poşetsiz)",
+          "Yumurta kabukları ve bayat ekmek",
+          "Solmuş kesme çiçekler ve küçük ev bitkileri"
+        ],
+        "doNotPutIn": [
+          "Et, kemik, balık kılçığı ve hayvansal yağlar",
+          "Toprak, taşlar ve şömine külü",
+          "Evcil hayvan dışkısı ve kedi kumu",
+          "Plastik poşetler (dökme veya kağıt poşette atın)"
+        ]
+      },
+      "zm": {
+        "name": "Karışık",
+        "container": "Siyah konteyner",
+        "putIn": [
+          "Et, kemik ve süt ürünü artıkları",
+          "Kullanılmış kağıt havlu, peçete ve fişler",
+          "Yağlanmış veya kirli kağıt ambalajlar",
+          "Kırık bardak, porselen, bebek bezi ve süpürge tozu"
+        ],
+        "doNotPutIn": [
+          "Geri dönüşüme uygun atıklar: kağıt, cam, plastik ve metal",
+          "İlaçlar, piller ve elektronik (PSZOK veya eczaneye verin)",
+          "İnşaat molozu, lastikler ve boyalar"
+        ]
+      }
+    }
+  },
+  "cities": {
+    "eyebrow": "Polonya kapsamı",
+    "title": "Şehrinizi kontrol edin",
+    "lead": "mOdpady doğrudan Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, belediye portalları (Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, Piaseczno) ve EcoHarmonogram veritabanına (6.800'den fazla belediye) bağlanır. Yalnızca PDF yayınlayan şehirler planlanmıştır.",
+    "searchPlaceholder": "Şehir veya belediye yazın, örn. Warszawa, Krakow, Wroclaw, Gdansk",
+    "searchAria": "Şehir veya belediye ara",
+    "filterAll": "Tümü",
+    "filterActive": "Şu an aktif",
+    "filterSoon": "Planlandı",
+    "ecoBannerTitle": "EcoHarmonogram ile 6.800'den fazla belediye",
+    "ecoBannerBody": "Belediyeniz toplama günlerini EcoHarmonogram üzerinde yayınlıyorsa uygulama adres aramasında otomatik bulur.",
+    "emptyTitle": "Bu şehir öne çıkan listede görünmüyor",
+    "emptyBody": "Tam adresinizi doğrudan Android uygulamasında arayın. Tam katalog 6.800'den fazla Polonya belediyesini kapsar.",
+    "providerWarsaw": "Warszawa 19115 + PDF ayrıştırıcı",
+    "providerWroclaw": "Ekosystem Wroclaw",
+    "providerEco": "EcoHarmonogram",
+    "providerSmiecioPlan": "Belediye portalı · SmiecioPlan",
+    "providerMunicipal": "Doğrudan belediye portalı",
+    "providerSoon": "Yalnızca PDF · planlandı"
+  },
+  "highlights": {
+    "eyebrow": "Günlük kullanım için",
+    "title": "Her telefonda hızlı ve hafif",
+    "card1Title": "Ana ekran widget'ları",
+    "card1Body": "Kompakt ve orta boyutlu widget'lar bir sonraki toplama tarihini doğrudan yerel veritabanından gösterir.",
+    "card2Title": "Saat 19:00 hatırlatmaları",
+    "card2Body": "Her kayıtlı adres için bir gün önceden bildirim ayarlayın. Veri senkronizasyonu yalnızca ilerleme çubuğu gösterir ve bitince kaybolur.",
+    "card3Title": "GitHub üzerinden güncellemeler",
+    "card3Body": "Açılışta en yeni GitHub sürümünü kontrol eder ve kayıtlı adreslerinizi koruyarak güncel APK kurmanıza izin verir.",
+    "card4Title": "Dört dil desteği",
+    "card4Body": "Arayüz, gün adları ve atık ayrıştırma kuralları Lehçe, İngilizce, Ukraynaca ve Türkçe olarak eksiksiz sunulur."
+  },
+  "faq": {
+    "eyebrow": "Sık sorulan sorular",
+    "title": "Temel bilgiler",
+    "q1": "mOdpady internet bağlantısı olmadan çalışır mı?",
+    "a1": "Evet. İndirilen takvimler telefonunuzdaki yerel Room veritabanında saklanır. Liste, takvim görünümü, widget'lar, hatırlatmalar ve PDF oluşturucu tamamen çevrimdışı çalışır.",
+    "q2": "Toplama tarihleri nereden geliyor?",
+    "a2": "Warszawa 19115 (resmi PDF takvimleri dahil), Ekosystem Wroclaw ve 6.800'den fazla belediyeyi kapsayan EcoHarmonogram kaynaklarından gelir.",
+    "q3": "Uygulama kişisel veri veya GPS konumu topluyor mu?",
+    "a3": "Hayır. Kullanıcı hesabı, reklam ve telemetri yoktur. Kayıtlı adresler cihazınızda kalır ve yalnızca takvim sorgusu için kullanılır.",
+    "q4": "Hangi Android sürümleri destekleniyor?",
+    "a4": "Android 8.0 Oreo ve üzeri (API 26+), güncel Android 15 cihazlar dahil."
+  },
+  "footer": {
+    "tagline": "Reklamsız ve takipsiz atık toplama takvimi.",
+    "privacy": "Gizlilik Politikası",
+    "source": "GitHub Deposu",
+    "releases": "APK Sürümleri",
+    "llms": "llms.txt",
+    "license": "GPLv3 Lisansı · Android 8.0+"
+  },
+  "privacy": {
+    "eyebrow": "Gizlilik",
+    "title": "Gizlilik Politikası",
+    "updated": "Son güncelleme: Aralık 2026",
+    "intro": "mOdpady; kullanıcı hesabı, reklam ve izleme kütüphaneleri içermeyen açık kaynaklı bir Android uygulamasıdır.",
+    "s1Title": "Cihazda saklanan veriler",
+    "s1Body": "Kayıtlı sokak adresleri, özel konum adları (ör. Ev veya İş), hatırlatma tercihleri ve indirilen toplama günleri yalnızca cihazınızdaki yerel Room veritabanında tutulur.",
+    "s2Title": "Ağ bağlantıları",
+    "s2Body": "Uygulama yalnızca resmi takvim sunucularına (Warszawa 19115, Ekosystem Wroclaw, EcoHarmonogram) ve isteğe bağlı olarak yeni APK sürümü kontrolü için GitHub Releases API'sine bağlanır.",
+    "s3Title": "Android izinleri",
+    "s3Body": "Bildirim ve alarm izinleri yalnızca saat 19:00 hatırlatmalarını göstermek ve veri yenilenirken geçici ilerleme çubuğu sunmak için kullanılır.",
+    "s4Title": "Verilerin silinmesi",
+    "s4Body": "Kayıtlı tüm konumları ayarlar menüsünden tek dokunuşla silebilirsiniz. Uygulamayı kaldırmak tüm yerel veritabanını siler.",
+    "contactTitle": "Kaynak kodu ve iletişim",
+    "contactBody": "Uygulamanın tam kaynak kodu GitHub üzerindeki ancym0n/mOdpady deposunda GPLv3 lisansı ile herkese açıktır."
+  }
+}

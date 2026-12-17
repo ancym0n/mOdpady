@@ -1,0 +1,166 @@
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);
+    gap: 32px;
+  }
+
+  .pdf-workbench {
+    grid-template-columns: 1fr;
+  }
+
+  .city-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .main-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-section {
+    padding: 36px 0 48px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .section {
+    padding: 52px 0;
+  }
+
+  .highlights-grid,
+  .seg-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand-wordmark {
+    font-size: 18px;
+  }
+
+  .lang-btn {
+    min-width: 34px;
+    min-height: 40px;
+    padding: 0 7px;
+    font-size: 12px;
+  }
+
+  .hero-trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+
+  .demo-controls {
+    flex-wrap: wrap;
+  }
+
+  .video-spec-pill {
+    display: none;
+  }
+
+  .pdf-stage {
+    padding: 12px;
+  }
+
+  .pdf-paper {
+    padding: 18px 16px;
+    min-height: 390px;
+  }
+
+  .pdf-rows {
+    grid-template-columns: 1fr;
+  }
+
+  .seg-panel {
+    padding: 20px 18px;
+  }
+
+  .city-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .city-filter-pills {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .city-filter-btn {
+    flex: 1;
+    padding: 0 8px;
+  }
+
+  .privacy-card {
+    padding: 24px 18px;
+  }
+
+  .header-back-btn {
+    min-width: 44px;
+    padding: 0 11px;
+  }
+
+  .back-btn-label {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-link {
+    gap: 6px;
+  }
+
+  .brand-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brand-wordmark {
+    font-size: 16px;
+  }
+
+  .lang-switch {
+    padding: 2px;
+  }
+
+  .lang-btn {
+    min-width: 30px;
+    min-height: 40px;
+    padding: 0 5px;
+    font-size: 12px;
+  }
+
+  .phone-shell {
+    padding: 8px;
+    border-radius: 28px;
+  }
+
+  .phone-screen {
+    border-radius: 20px;
+    padding: 12px 10px;
+  }
+
+  .pdf-row {
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 8px;
+    padding: 9px 10px;
+  }
+}
