@@ -79,7 +79,7 @@ class PolandAllCitiesTest {
         assertTrue(TorunMpoClient.isTorunPointId(pointId))
         val html = """
             <a href="#ko">Zmieszane</a>
-            <div id="ko" class="tab-pane"><table><tr><td>2026-12-18</td><td>2026-12-25</td></tr></table></div>
+            <div id="ko" class="tab-pane"><p>Brak terminów</p></div>
             <div id="tw" class="tab-pane"><table><tr><td>2026-12-21</td></tr></table></div>
             <div id="pa" class="tab-pane"><table><tr><td>2026-12-22</td></tr></table></div>
             <div id="sz" class="tab-pane"><table><tr><td>2026-12-23</td></tr></table></div>
@@ -87,12 +87,14 @@ class PolandAllCitiesTest {
         """.trimIndent()
 
         val schedule = TorunMpoClient.parseScheduleHtml(pointId, html)
-        assertEquals(6, schedule.pickups.size)
-        assertTrue(schedule.pickups.any { it.second == WasteFraction.ZM })
+        assertEquals(4, schedule.pickups.size)
+        assertFalse(schedule.pickups.any { it.second == WasteFraction.ZM })
         assertTrue(schedule.pickups.any { it.second == WasteFraction.MT })
         assertTrue(schedule.pickups.any { it.second == WasteFraction.OP })
         assertTrue(schedule.pickups.any { it.second == WasteFraction.OS })
         assertTrue(schedule.pickups.any { it.second == WasteFraction.BK })
+        assertTrue(GitHubUpdateChecker.isNewerVersion("v1.1.0", "1.0.0"))
+        assertFalse(GitHubUpdateChecker.isNewerVersion("v1.1.0", "1.1.0"))
     }
 
     @Test

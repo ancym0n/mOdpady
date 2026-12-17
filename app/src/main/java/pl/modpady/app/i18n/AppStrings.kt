@@ -129,7 +129,7 @@ data class HomeStrings(
     val emptyWithLocationsBody: String = "Pobierz aktualne terminy wywozu dla swojego adresu",
     val emptyWithLocationsCta: String = "Pobierz harmonogram",
     val emptyNoLocationsTitle: String = "Dodaj swój adres",
-    val emptyNoLocationsBody: String = "Wpisz miasto, ulicę i numer budynku. Obsługujemy Warszawę, Wrocław, Gdańsk i ponad 6800 gmin.",
+    val emptyNoLocationsBody: String = "Wpisz miasto, ulicę i numer budynku. Obsługujemy Warszawę, Kraków, Wrocław, Gdańsk i ponad 6 800 gmin.",
     val emptyNoLocationsCta: String = "Dodaj adres",
 )
 
@@ -176,9 +176,9 @@ data class LocationEditorStrings(
     val postalCodePlaceholder: String = "00-001",
     val cityStepLabel: String = "Wybierz miasto lub gminę",
     val citySearchLabel: String = "Miasto lub gmina",
-    val citySearchPlaceholder: String = "np. Warszawa, Wrocław, Gdańsk, Pruszków",
+    val citySearchPlaceholder: String = "np. Warszawa, Kraków, Wrocław, Gdańsk",
     val popularCitiesTitle: String = "Popularne miasta",
-    val supportedCitiesFootnote: String = "Obsługujemy ponad 6 400 miast i gmin w Polsce. Kolejne dodajemy w aktualizacjach.",
+    val supportedCitiesFootnote: String = "Obsługujemy ponad 6 800 miast i gmin w Polsce. Kolejne dodajemy w aktualizacjach.",
     val changeCityButton: String = "Zmień",
     val streetSearchLabel: String = "Ulica i numer budynku",
     val streetSearchPlaceholderGeneric: String = "np. Długa 1",

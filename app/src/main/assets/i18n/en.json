@@ -73,7 +73,7 @@
     "emptyWithLocationsBody": "Fetch upcoming collection dates for your saved address",
     "emptyWithLocationsCta": "Get schedule",
     "emptyNoLocationsTitle": "Add your address",
-    "emptyNoLocationsBody": "Enter city, street, and house number. Supports Warsaw, Wrocław, Gdańsk, and 6,800+ Polish municipalities.",
+    "emptyNoLocationsBody": "Enter city, street, and house number. Supports Warsaw, Krakow, Wroclaw, Gdansk, and over 6,800 Polish municipalities.",
     "emptyNoLocationsCta": "Add address"
   },
   "calendarGrid": {
@@ -124,9 +124,9 @@
     "postalCodePlaceholder": "00-001",
     "cityStepLabel": "Choose your city or municipality",
     "citySearchLabel": "City or municipality",
-    "citySearchPlaceholder": "e.g. Warszawa, Wrocław, Gdańsk, Pruszków",
+    "citySearchPlaceholder": "e.g. Warszawa, Kraków, Wrocław, Gdańsk",
     "popularCitiesTitle": "Popular cities",
-    "supportedCitiesFootnote": "Over 6,400 cities and municipalities in Poland are supported. More are added in updates.",
+    "supportedCitiesFootnote": "Over 6,800 cities and municipalities in Poland are supported. More are added in updates.",
     "changeCityButton": "Change",
     "streetSearchLabel": "Street and house number",
     "streetSearchPlaceholderGeneric": "e.g. Długa 1",

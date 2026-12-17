@@ -158,7 +158,6 @@ class SosnowiecRemondisClient(
 
         val numbers = fetchNumbers(streetId, forceRefresh = true)
         val numEntry = numbers.firstOrNull { it.id == numberId }
-            ?: numbers.firstOrNull()
             ?: throw Warszawa19115Exception("Nie znaleziono numeru posesji w bazie Sosnowca.")
 
         val url = "$BASE_URL/reports".toHttpUrl().newBuilder()
@@ -170,11 +169,18 @@ class SosnowiecRemondisClient(
             .build()
         val reportMetaRaw = getText(url.toString())
         val reportMeta = json.decodeFromString<RemondisReportResponse>(reportMetaRaw)
-        if (reportMeta.filePath.isBlank()) {
+        val rawPath = reportMeta.filePath.trim()
+        if (rawPath.isBlank()) {
             throw Warszawa19115Exception("Serwis Sosnowca nie zwrócił tabeli harmonogramu.")
         }
+        val reportUrl = if (rawPath.startsWith("http://", ignoreCase = true) || rawPath.startsWith("https://", ignoreCase = true)) {
+            rawPath
+        } else {
+            BASE_URL.toHttpUrl().resolve(rawPath)?.toString()
+                ?: throw Warszawa19115Exception("Nieprawidłowy adres raportu dla Sosnowca.")
+        }
 
-        val html = getText(reportMeta.filePath)
+        val html = getText(reportUrl)
         val yearInt = activeYear.value.trim().toIntOrNull() ?: today.year
         parseReportHtml(encodedPointId, html, yearInt)
     }

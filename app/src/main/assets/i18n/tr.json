@@ -73,7 +73,7 @@
     "emptyWithLocationsBody": "Kayıtlı adresiniz için güncel toplama günlerini alın",
     "emptyWithLocationsCta": "Takvimi indir",
     "emptyNoLocationsTitle": "Adresinizi ekleyin",
-    "emptyNoLocationsBody": "Şehir, sokak ve bina numarası girin. Varşova, Wrocław, Gdańsk ve 6.800'den fazla belediye desteklenir.",
+    "emptyNoLocationsBody": "Şehir, sokak ve bina numarası girin. Varşova, Krakov, Wrocław, Gdańsk ve 6.800'den fazla belediye desteklenir.",
     "emptyNoLocationsCta": "Adres ekle"
   },
   "calendarGrid": {
@@ -124,9 +124,9 @@
     "postalCodePlaceholder": "00-001",
     "cityStepLabel": "Şehir veya belediye seçin",
     "citySearchLabel": "Şehir veya belediye",
-    "citySearchPlaceholder": "örn. Warszawa, Wrocław, Gdańsk, Pruszków",
+    "citySearchPlaceholder": "örn. Warszawa, Kraków, Wrocław, Gdańsk",
     "popularCitiesTitle": "Popüler şehirler",
-    "supportedCitiesFootnote": "Polonya'da 6.400'den fazla şehir ve belediye desteklenir. Yenileri güncellemelerle eklenir.",
+    "supportedCitiesFootnote": "Polonya'da 6.800'den fazla şehir ve belediye desteklenir. Yenileri güncellemelerle eklenir.",
     "changeCityButton": "Değiştir",
     "streetSearchLabel": "Sokak ve bina numarası",
     "streetSearchPlaceholderGeneric": "örn. Długa 1",

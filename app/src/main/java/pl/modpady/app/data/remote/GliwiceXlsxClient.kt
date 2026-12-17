@@ -17,6 +17,7 @@ import pl.modpady.app.domain.model.POLAND_ZONE
 import pl.modpady.app.domain.model.SupportedCity
 import pl.modpady.app.domain.model.WasteFraction
 import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
 import java.io.InputStreamReader
 import java.nio.charset.StandardCharsets
 import java.time.DayOfWeek
@@ -60,10 +61,14 @@ class GliwiceXlsxClient(
                 return@withContext cachedEntries
             }
             val pageHtml = getBytes(PAGE_URL).toString(StandardCharsets.UTF_8)
+            val currentYear = LocalDate.now(POLAND_ZONE).year
             val xlsxUrls = XLSX_REGEX.findAll(pageHtml)
                 .map { it.value }
                 .distinct()
-                .filter { it.contains("2026") || it.contains("2027") }
+                .filter { url ->
+                    val yr = Regex("""(20\d{2})""").findAll(url).lastOrNull()?.groupValues?.get(1)?.toIntOrNull()
+                    yr != null && yr >= currentYear
+                }
                 .toList()
                 .ifEmpty {
                     listOf(
@@ -259,26 +264,46 @@ class GliwiceXlsxClient(
                 .replace(Regex("""\s+"""), " ")
                 .trim()
 
+        private const val MAX_ZIP_ENTRY_BYTES = 24 * 1024 * 1024
+
+        private fun readBoundedEntry(zis: ZipInputStream): ByteArray {
+            val out = ByteArrayOutputStream()
+            val buf = ByteArray(8192)
+            var total = 0
+            while (true) {
+                val n = zis.read(buf)
+                if (n <= 0) break
+                total += n
+                if (total > MAX_ZIP_ENTRY_BYTES) {
+                    throw IllegalStateException("ZIP entry exceeds size limit.")
+                }
+                out.write(buf, 0, n)
+            }
+            return out.toByteArray()
+        }
+
         internal fun parseWorkbook(xlsxBytes: ByteArray, year: Int): List<GliwiceAddressEntry> {
             val files = mutableMapOf<String, ByteArray>()
             ZipInputStream(ByteArrayInputStream(xlsxBytes)).use { zis ->
                 while (true) {
                     val entry = zis.nextEntry ?: break
                     if (!entry.isDirectory) {
-                        files[entry.name] = zis.readBytes()
+                        files[entry.name] = readBoundedEntry(zis)
                     }
                 }
             }
 
             val sharedStrings = files["xl/sharedStrings.xml"]?.let(::parseSharedStrings).orEmpty()
-            val sheetTitles = files["xl/workbook.xml"]?.let(::parseWorkbookSheets).orEmpty()
+            val relsById = files["xl/_rels/workbook.xml.rels"]?.let(::parseWorkbookRels).orEmpty()
+            val sheetRefs = files["xl/workbook.xml"]?.let(::parseWorkbookSheets).orEmpty()
             val yearStart = LocalDate.of(year, 1, 1)
             val yearEnd = LocalDate.of(year, 12, 31)
 
             // Sheet 1: Wywozy za Święta (fraction -> (origDate -> shiftedDate))
             val shifts = mutableMapOf<WasteFraction, MutableMap<LocalDate, LocalDate>>()
             var currentShiftFraction: WasteFraction? = null
-            files["xl/worksheets/sheet1.xml"]?.let { sheet1 ->
+            val firstSheetPath = sheetRefs.firstOrNull()?.second?.let { relsById[it] } ?: "xl/worksheets/sheet1.xml"
+            files[firstSheetPath]?.let { sheet1 ->
                 for (row in parseSheetRows(sheet1, sharedStrings)) {
                     val rowJoined = row.joinToString(" ")
                     val maybeFrac = EcoHarmonogramClient.mapFractionName(rowJoined)
@@ -297,8 +322,9 @@ class GliwiceXlsxClient(
             val displayMap = mutableMapOf<String, String>()
             val districtMap = mutableMapOf<String, String>()
 
-            sheetTitles.forEachIndexed { idx, sheetName ->
-                val sheetBytes = files["xl/worksheets/sheet${idx + 1}.xml"] ?: return@forEachIndexed
+            sheetRefs.forEachIndexed { idx, (sheetName, rId) ->
+                val resolvedPath = rId?.let { relsById[it] } ?: "xl/worksheets/sheet${idx + 1}.xml"
+                val sheetBytes = files[resolvedPath] ?: return@forEachIndexed
                 val normTitle = EcoHarmonogramClient.normalize(sheetName)
                 if (normTitle.contains("mycie") || normTitle.contains("swiet") || normTitle.contains("tekst")) {
                     return@forEachIndexed
@@ -480,14 +506,34 @@ class GliwiceXlsxClient(
             return out
         }
 
-        private fun parseWorkbookSheets(xmlBytes: ByteArray): List<String> {
-            val out = mutableListOf<String>()
+        private fun parseWorkbookRels(xmlBytes: ByteArray): Map<String, String> {
+            val out = mutableMapOf<String, String>()
+            val parser = SAXParserFactory.newInstance().newSAXParser()
+            parser.parse(InputSource(InputStreamReader(ByteArrayInputStream(xmlBytes), StandardCharsets.UTF_8)), object : DefaultHandler() {
+                override fun startElement(uri: String?, localName: String?, qName: String, attributes: Attributes?) {
+                    val tag = localName?.takeIf { it.isNotEmpty() } ?: qName
+                    if (tag == "Relationship") {
+                        val id = attributes?.getValue("Id").orEmpty()
+                        val target = attributes?.getValue("Target").orEmpty().trimStart('/')
+                        if (id.isNotBlank() && target.isNotBlank()) {
+                            out[id] = if (target.startsWith("xl/")) target else "xl/$target"
+                        }
+                    }
+                }
+            })
+            return out
+        }
+
+        private fun parseWorkbookSheets(xmlBytes: ByteArray): List<Pair<String, String?>> {
+            val out = mutableListOf<Pair<String, String?>>()
             val parser = SAXParserFactory.newInstance().newSAXParser()
             parser.parse(InputSource(InputStreamReader(ByteArrayInputStream(xmlBytes), StandardCharsets.UTF_8)), object : DefaultHandler() {
                 override fun startElement(uri: String?, localName: String?, qName: String, attributes: Attributes?) {
                     val tag = localName?.takeIf { it.isNotEmpty() } ?: qName
                     if (tag == "sheet") {
-                        attributes?.getValue("name")?.let { out.add(it) }
+                        val name = attributes?.getValue("name") ?: return
+                        val rId = attributes.getValue("r:id") ?: attributes.getValue("id")
+                        out.add(name to rId)
                     }
                 }
             })

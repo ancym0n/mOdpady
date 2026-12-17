@@ -73,7 +73,7 @@
     "emptyWithLocationsBody": "Отримайте актуальні дати вивозу для збереженої адреси",
     "emptyWithLocationsCta": "Отримати графік",
     "emptyNoLocationsTitle": "Додайте адресу",
-    "emptyNoLocationsBody": "Введіть місто, вулицю та номер будинку. Підтримуємо Варшаву, Вроцлав, Гданськ і понад 6800 гмін.",
+    "emptyNoLocationsBody": "Введіть місто, вулицю та номер будинку. Підтримуємо Варшаву, Краків, Вроцлав, Гданськ і понад 6 800 гмін.",
     "emptyNoLocationsCta": "Додати адресу"
   },
   "calendarGrid": {
@@ -124,9 +124,9 @@
     "postalCodePlaceholder": "00-001",
     "cityStepLabel": "Виберіть місто або гміну",
     "citySearchLabel": "Місто або гміна",
-    "citySearchPlaceholder": "напр. Warszawa, Wrocław, Gdańsk, Pruszków",
+    "citySearchPlaceholder": "напр. Warszawa, Kraków, Wrocław, Gdańsk",
     "popularCitiesTitle": "Популярні міста",
-    "supportedCitiesFootnote": "Підтримуємо понад 6 400 міст і гмін у Польщі. Нові додаємо в оновленнях.",
+    "supportedCitiesFootnote": "Підтримуємо понад 6 800 міст і гмін у Польщі. Нові додаємо в оновленнях.",
     "changeCityButton": "Змінити",
     "streetSearchLabel": "Вулиця та номер будинку",
     "streetSearchPlaceholderGeneric": "напр. Długa 1",

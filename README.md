@@ -15,7 +15,7 @@
 
 </div>
 
-**mOdpady** to darmowa aplikacja na Androida do sprawdzania terminów wywozu śmieci. Zero reklam, zero kont i pełna praca offline. Zobacz interaktywny podgląd, edytor kartki A4 i listę miast na [ancymon.dev/mOdpady](https://ancymon.dev/mOdpady/).
+**mOdpady** to darmowa aplikacja na Androida do sprawdzania terminów wywozu śmieci. Działa bez reklam, bez kont i offline. Interaktywny podgląd, edytor kartki A4 i listę miast sprawdzisz na [ancymon.dev/mOdpady](https://ancymon.dev/mOdpady/).
 
 <div align="center">
 
@@ -25,11 +25,11 @@
 
 ## Funkcje
 
-- **Wiele adresów**: lista posortowana od najbliższego wywozu w całym kraju.
-- **Widżety i alerty**: widżety na ekran główny, szybka ściągawka segregacji i przypomnienie o 19:00 dzień wcześniej.
-- **Wydruk A4**: prosty PDF na lodówkę z ikonami frakcji, wyborem układu i rozmiarem druku.
-- **Kopia i kalendarz**: lokalna kopia zapasowa, plik `.ics` oraz opcjonalny Kalendarz Google.
-- **4 języki i aktualizacje**: interfejs po polsku, angielsku, ukraińsku i turecku oraz sprawdzanie nowych wydań na GitHubie.
+- Zapiszesz dowolne adresy w całym kraju i przejrzysz listę posortowaną od najbliższego wywozu.
+- Dodasz kompaktowy albo średni widżet na ekran główny, sprawdzisz zasady segregacji 5 frakcji i ustawisz przypomnienie na 19:00 dzień wcześniej.
+- Wyeksportujesz prosty plik PDF A4 na lodówkę z ikonami frakcji, wyborem układu oraz rozmiaru druku.
+- Wykonasz lokalną kopię zapasową, wyeksportujesz plik `.ics` albo zsynchronizujesz terminy z Kalendarzem Google.
+- Przełączysz interfejs między językiem polskim, angielskim, ukraińskim oraz tureckim i pobierzesz nowe wydania APK z GitHuba.
 
 ![Najbliższe wywozy, kalendarz, powiadomienia i miasta](assets/showcase-app.png)
 
@@ -38,24 +38,25 @@
 ## Miasta
 
 ### Działa teraz
-- [x] **Warszawa** (`warszawa19115.pl` + parser PDF)
-- [x] **Wrocław** (`ekosystem.wroc.pl`)
-- [x] **Kraków, Poznań, Łódź, Katowice, Szczecin, Gdynia, Zielona Góra, Gorzów Wielkopolski** (bezpośrednie API miejskie)
-- [x] **Bydgoszcz, Toruń, Lublin, Sosnowiec, Gliwice, Piaseczno** (dedykowane portale miejskie i harmonogramy XLSX)
-- [x] **6 800+ miast i gmin w EcoHarmonogramie**, w tym Gdańsk, Białystok, Częstochowa, Rzeszów, Opole, Bielsko-Biała, Tychy, Sopot, Bytom, Zabrze i Pruszków
+- [x] Warszawa przez system `warszawa19115.pl` oraz parser PDF
+- [x] Wrocław przez system `ekosystem.wroc.pl`
+- [x] Kraków, Poznań, Łódź, Katowice, Szczecin, Gdynia, Zielona Góra, Gorzów Wielkopolski przez bezpośrednie interfejsy miejskie
+- [x] Bydgoszcz, Toruń, Lublin, Sosnowiec, Gliwice, Piaseczno przez portale miejskie i arkusze XLSX
+- [x] Ponad 6 800 miast i gmin w EcoHarmonogramie, w tym Gdańsk, Białystok, Częstochowa, Rzeszów, Opole, Bielsko-Biała, Tychy, Sopot, Bytom, Zabrze oraz Pruszków
 
-### Do dodania (obecnie wyłącznie skanowane PDF)
+### Do dodania
+Miasta publikujące harmonogramy wyłącznie jako skanowane pliki PDF:
 - [ ] Olsztyn, Kielce, Radom, Rybnik, Legionowo, Marki
 
 ## Instalacja
 
-1. Pobierz `mOdpady.apk` z zakładki [Releases](https://github.com/ancym0n/mOdpady/releases/latest) lub ze strony [ancymon.dev/mOdpady](https://ancymon.dev/mOdpady/).
-2. Zainstaluj na telefonie z Androidem 8.0 lub nowszym.
-3. Wybierz swoje miasto lub gminę, a następnie znajdź ulicę i numer budynku.
+1. Pobierz plik `mOdpady.apk` z zakładki [Releases](https://github.com/ancym0n/mOdpady/releases/latest) albo ze strony [ancymon.dev/mOdpady](https://ancymon.dev/mOdpady/).
+2. Zainstaluj aplikację na telefonie z Androidem 8.0 lub nowszym.
+3. Wybierz miasto albo gminę, a potem wskaż ulicę i numer budynku.
 
 ## Budowanie
 
-Wymagane do kompilacji: JDK 17 lub 21 oraz Android SDK 35 (bez kluczy API):
+Wymaga JDK 17 lub 21 oraz Android SDK 35 bez kluczy API:
 
 ```bash
 ./gradlew testDebugUnitTest
@@ -64,4 +65,4 @@ Wymagane do kompilacji: JDK 17 lub 21 oraz Android SDK 35 (bez kluczy API):
 
 ## Prywatność i licencja
 
-Aplikacja nie zbiera żadnych danych i nie ma reklam. Szczegóły znajdziesz w [polityce prywatności](https://ancymon.dev/mOdpady/privacy/). Projekt niezależny na licencji [GNU General Public License v3.0](LICENSE).
+Aplikacja nie zbiera danych osobowych i nie wyświetla reklam. Zapisane adresy przechowujesz lokalnie w bazie Room, a szczegółowe zasady opisuje [polityka prywatności](https://ancymon.dev/mOdpady/privacy/). Kod działa na licencji [GNU General Public License v3.0](LICENSE).

@@ -214,7 +214,7 @@ class TorunMpoClient(
 
         private val CSRF_REGEX = Regex("""name=['"]csrfmiddlewaretoken['"]\s+value=['"]([^'"]+)['"]""")
         private val TAB_LINK_REGEX = Regex("""<a[^>]+href=["']#([a-z0-9_-]+)["'][^>]*>(.*?)</a>""", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
-        private val TAB_PANE_REGEX = Regex("""<div\b([^>]*\btab-pane\b[^>]*)>(.*?)</table>""", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
+        private val TAB_PANE_REGEX = Regex("""<div\b([^>]*\btab-pane\b[^>]*)>((?:(?!<div\b[^>]*\btab-pane\b).)*?)</table>""", setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL))
         private val TAB_ID_ATTR_REGEX = Regex("""\bid=["']([a-z0-9_-]+)["']""", RegexOption.IGNORE_CASE)
         private val DATE_REGEX = Regex("""\b(\d{4}-\d{2}-\d{2})\b""")
 
@@ -296,9 +296,11 @@ class TorunMpoClient(
             val store = ConcurrentHashMap<String, List<Cookie>>()
             val jar = object : CookieJar {
                 override fun saveFromResponse(url: HttpUrl, cookies: List<Cookie>) {
-                    val current = store[url.host]?.toMutableMapOrEmpty() ?: mutableMapOf()
-                    for (c in cookies) current[c.name] = c
-                    store[url.host] = current.values.toList()
+                    store.compute(url.host) { _, existing ->
+                        val map = existing?.toMutableMapOrEmpty() ?: mutableMapOf()
+                        for (c in cookies) map[c.name] = c
+                        map.values.toList()
+                    }
                 }
                 override fun loadForRequest(url: HttpUrl): List<Cookie> =
                     store[url.host].orEmpty()

@@ -73,7 +73,7 @@
     "emptyWithLocationsBody": "Pobierz aktualne terminy wywozu dla swojego adresu",
     "emptyWithLocationsCta": "Pobierz harmonogram",
     "emptyNoLocationsTitle": "Dodaj swój adres",
-    "emptyNoLocationsBody": "Wpisz miasto, ulicę i numer budynku. Obsługujemy Warszawę, Wrocław, Gdańsk i ponad 6800 gmin.",
+    "emptyNoLocationsBody": "Wpisz miasto, ulicę i numer budynku. Obsługujemy Warszawę, Kraków, Wrocław, Gdańsk i ponad 6 800 gmin.",
     "emptyNoLocationsCta": "Dodaj adres"
   },
   "calendarGrid": {
@@ -124,9 +124,9 @@
     "postalCodePlaceholder": "00-001",
     "cityStepLabel": "Wybierz miasto lub gminę",
     "citySearchLabel": "Miasto lub gmina",
-    "citySearchPlaceholder": "np. Warszawa, Wrocław, Gdańsk, Pruszków",
+    "citySearchPlaceholder": "np. Warszawa, Kraków, Wrocław, Gdańsk",
     "popularCitiesTitle": "Popularne miasta",
-    "supportedCitiesFootnote": "Obsługujemy ponad 6 400 miast i gmin w Polsce. Kolejne dodajemy w aktualizacjach.",
+    "supportedCitiesFootnote": "Obsługujemy ponad 6 800 miast i gmin w Polsce. Kolejne dodajemy w aktualizacjach.",
     "changeCityButton": "Zmień",
     "streetSearchLabel": "Ulica i numer budynku",
     "streetSearchPlaceholderGeneric": "np. Długa 1",
