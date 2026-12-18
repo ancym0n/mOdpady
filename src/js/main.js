@@ -63,6 +63,8 @@
     cityQuery: ""
   };
 
+  var lastRenderedFraction = state.activeFraction;
+
   function tr(key, fallback) {
     if (window.MOdpadyI18n && typeof window.MOdpadyI18n.t === "function") {
       return window.MOdpadyI18n.t(key, fallback);
@@ -389,7 +391,9 @@
       var cur = video.currentTime || 0;
       timeDisplay.textContent = formatTime(cur) + " / " + formatTime(dur);
       if (dur > 0) {
-        scrubber.value = String(Math.round((cur / dur) * 1000));
+        var pct = Math.min(100, Math.max(0, (cur / dur) * 100));
+        scrubber.value = String(Math.round((pct / 100) * 1000));
+        scrubber.style.setProperty("--scrub-pct", pct.toFixed(2) + "%");
       }
     }
 
@@ -429,10 +433,38 @@
 
     scrubber.addEventListener("input", function () {
       var dur = video.duration || 0;
+      var pct = Math.min(100, Math.max(0, Number(scrubber.value) / 10));
+      scrubber.style.setProperty("--scrub-pct", pct.toFixed(2) + "%");
       if (dur > 0) {
         video.currentTime = (Number(scrubber.value) / 1000) * dur;
       }
     });
+
+    var frame = video.closest(".demo-frame");
+    if (frame) {
+      frame.addEventListener("keydown", function (ev) {
+        var target = ev.target;
+        var isRange = target === scrubber;
+        if (ev.key === "m" || ev.key === "M") {
+          ev.preventDefault();
+          video.muted = !video.muted;
+          updateUi();
+        } else if ((ev.key === "f" || ev.key === "F") && fullBtn) {
+          ev.preventDefault();
+          fullBtn.click();
+        } else if ((ev.key === "k" || ev.key === "K") || (ev.key === " " && target === stage)) {
+          ev.preventDefault();
+          togglePlay();
+        } else if (!isRange && (ev.key === "ArrowLeft" || ev.key === "ArrowRight")) {
+          var dur = video.duration || 0;
+          if (dur > 0) {
+            ev.preventDefault();
+            var delta = ev.key === "ArrowRight" ? 5 : -5;
+            video.currentTime = Math.min(dur, Math.max(0, (video.currentTime || 0) + delta));
+          }
+        }
+      });
+    }
 
     video.addEventListener("loadedmetadata", updateUi);
     video.addEventListener("timeupdate", updateUi);
@@ -537,10 +569,20 @@
     }
 
     var key = state.activeFraction;
+    var changed = key !== lastRenderedFraction;
+    lastRenderedFraction = key;
+
     var tabs = document.querySelectorAll("[data-fraction]");
     for (var i = 0; i < tabs.length; i += 1) {
       var selected = tabs[i].getAttribute("data-fraction") === key;
       tabs[i].setAttribute("aria-selected", selected ? "true" : "false");
+      tabs[i].setAttribute("tabindex", selected ? "0" : "-1");
+    }
+
+    if (changed) {
+      panel.classList.remove("is-swapping");
+      void panel.offsetWidth;
+      panel.classList.add("is-swapping");
     }
 
     titleEl.textContent = tr("seg.fractions." + key + ".name", key);
@@ -587,6 +629,12 @@
     var resultsEl = document.getElementById("city-results");
     if (!resultsEl) {
       return;
+    }
+
+    var searchInput = document.getElementById("city-search");
+    var clearBtn = document.getElementById("city-search-clear");
+    if (clearBtn && searchInput) {
+      clearBtn.hidden = !searchInput.value;
     }
 
     var filterBtns = document.querySelectorAll("[data-city-filter]");
@@ -644,10 +692,28 @@
 
   function bindCities() {
     var searchInput = document.getElementById("city-search");
+    var clearBtn = document.getElementById("city-search-clear");
     if (searchInput) {
       searchInput.addEventListener("input", function () {
         state.cityQuery = searchInput.value;
         renderCities();
+      });
+      searchInput.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && searchInput.value) {
+          ev.preventDefault();
+          searchInput.value = "";
+          state.cityQuery = "";
+          renderCities();
+        }
+      });
+    }
+
+    if (clearBtn && searchInput) {
+      clearBtn.addEventListener("click", function () {
+        searchInput.value = "";
+        state.cityQuery = "";
+        renderCities();
+        searchInput.focus();
       });
     }
 
@@ -660,7 +726,112 @@
     }
   }
 
-  /* 7. FAQ, Mobile Menu & Scroll Reveal */
+  /* 7. FAQ, Mobile Menu, Keyboard Groups, Header Scroll-Spy & Reveal */
+
+  function bindKeyboardGroup(containerSelector, itemSelector, options) {
+    var containers = document.querySelectorAll(containerSelector);
+    var opts = options || {};
+    for (var c = 0; c < containers.length; c += 1) {
+      containers[c].addEventListener("keydown", function (ev) {
+        var isVertical = Boolean(opts.vertical);
+        var prevKey = isVertical ? "ArrowUp" : "ArrowLeft";
+        var nextKey = isVertical ? "ArrowDown" : "ArrowRight";
+        if (
+          ev.key !== prevKey &&
+          ev.key !== nextKey &&
+          ev.key !== "Home" &&
+          ev.key !== "End"
+        ) {
+          return;
+        }
+        var items = Array.prototype.slice.call(ev.currentTarget.querySelectorAll(itemSelector));
+        if (!items.length) {
+          return;
+        }
+        var idx = items.indexOf(ev.target);
+        if (idx === -1) {
+          return;
+        }
+        ev.preventDefault();
+        var nextIdx = idx;
+        if (ev.key === nextKey) {
+          nextIdx = (idx + 1) % items.length;
+        } else if (ev.key === prevKey) {
+          nextIdx = (idx - 1 + items.length) % items.length;
+        } else if (ev.key === "Home") {
+          nextIdx = 0;
+        } else if (ev.key === "End") {
+          nextIdx = items.length - 1;
+        }
+        items[nextIdx].focus();
+        if (opts.activateOnFocus) {
+          items[nextIdx].click();
+        }
+      });
+    }
+  }
+
+  function bindKeyboardGroups() {
+    bindKeyboardGroup(".lang-switch", ".lang-btn", { activateOnFocus: false });
+    bindKeyboardGroup(".phone-loc-pills", ".loc-chip", { activateOnFocus: false });
+    bindKeyboardGroup(".phone-mode-switch", ".mode-btn", { activateOnFocus: false });
+    bindKeyboardGroup(".segmented-pair", ".seg-btn", { activateOnFocus: false });
+    bindKeyboardGroup(".city-filter-pills", ".city-filter-btn", { activateOnFocus: false });
+    bindKeyboardGroup(".seg-tabs", ".seg-tab", { activateOnFocus: true });
+    bindKeyboardGroup(".faq-list", ".faq-trigger", { vertical: true, activateOnFocus: false });
+  }
+
+  function bindHeaderScrollSpy() {
+    var header = document.querySelector(".site-header");
+    var sectionIds = ["demo", "pdf", "segregacja", "miasta", "faq"];
+    var navLinks = document.querySelectorAll('.main-nav a, .mobile-drawer a[href^="#"]');
+    var sections = [];
+    for (var i = 0; i < sectionIds.length; i += 1) {
+      var sec = document.getElementById(sectionIds[i]);
+      if (sec) {
+        sections.push(sec);
+      }
+    }
+
+    var scheduled = false;
+    function updateHeaderAndSpy() {
+      scheduled = false;
+      var y = window.scrollY || window.pageYOffset || 0;
+      if (header) {
+        header.classList.toggle("is-scrolled", y > 12);
+      }
+      if (!sections.length || !navLinks.length) {
+        return;
+      }
+
+      var activeId = "";
+      if (y > 80) {
+        var threshold = y + 190;
+        for (var s = 0; s < sections.length; s += 1) {
+          if (sections[s].offsetTop <= threshold) {
+            activeId = sections[s].id;
+          }
+        }
+      }
+
+      for (var l = 0; l < navLinks.length; l += 1) {
+        var href = navLinks[l].getAttribute("href");
+        var isMatch = activeId !== "" && href === "#" + activeId;
+        navLinks[l].classList.toggle("is-active", isMatch);
+      }
+    }
+
+    function requestUpdate() {
+      if (!scheduled) {
+        scheduled = true;
+        window.requestAnimationFrame(updateHeaderAndSpy);
+      }
+    }
+
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate, { passive: true });
+    updateHeaderAndSpy();
+  }
 
   function bindFaq() {
     var triggers = document.querySelectorAll(".faq-trigger");
@@ -685,28 +856,72 @@
       return;
     }
 
-    function closeDrawer() {
-      drawer.hidden = true;
+    var closeTimer = null;
+
+    function openDrawer() {
+      if (closeTimer) {
+        clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+      drawer.hidden = false;
+      document.body.classList.add("is-drawer-open");
+      toggle.setAttribute("aria-expanded", "true");
+      window.requestAnimationFrame(function () {
+        drawer.classList.add("is-open");
+      });
+    }
+
+    function closeDrawer(immediate) {
+      if (closeTimer) {
+        clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+      drawer.classList.remove("is-open");
+      document.body.classList.remove("is-drawer-open");
       toggle.setAttribute("aria-expanded", "false");
+      if (immediate) {
+        drawer.hidden = true;
+      } else {
+        closeTimer = setTimeout(function () {
+          drawer.hidden = true;
+          closeTimer = null;
+        }, 210);
+      }
     }
 
     toggle.addEventListener("click", function () {
-      var willOpen = drawer.hidden;
-      drawer.hidden = !willOpen;
-      toggle.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      if (drawer.hidden || !drawer.classList.contains("is-open")) {
+        openDrawer();
+      } else {
+        closeDrawer(false);
+      }
     });
 
     var links = drawer.querySelectorAll("a");
     for (var i = 0; i < links.length; i += 1) {
-      links[i].addEventListener("click", closeDrawer);
+      links[i].addEventListener("click", function () {
+        closeDrawer(true);
+      });
     }
 
     document.addEventListener("keydown", function (ev) {
       if (ev.key === "Escape" && !drawer.hidden) {
-        closeDrawer();
+        closeDrawer(false);
         toggle.focus();
       }
     });
+
+    if (typeof window.matchMedia === "function") {
+      var desktopQuery = window.matchMedia("(min-width: 861px)");
+      var onMediaChange = function (e) {
+        if (e.matches && !drawer.hidden) {
+          closeDrawer(true);
+        }
+      };
+      if (typeof desktopQuery.addEventListener === "function") {
+        desktopQuery.addEventListener("change", onMediaChange);
+      }
+    }
   }
 
   function bindReveals() {
@@ -760,6 +975,8 @@
     bindCities();
     bindFaq();
     bindMobileMenu();
+    bindKeyboardGroups();
+    bindHeaderScrollSpy();
     bindReveals();
     renderAllInteractive();
 

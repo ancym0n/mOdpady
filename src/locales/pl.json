@@ -189,6 +189,7 @@
     "lead": "mOdpady łączy się z systemami Warszawa 19115, Ekosystem Wrocław, ŚmiecioPlan, portalami miejskimi dla Bydgoszczy, Torunia, Lublina, Sosnowca, Gliwic i Piaseczna oraz z bazą EcoHarmonogram w ponad 6 800 gminach. Miasta publikujące skany PDF czekają na wdrożenie.",
     "searchPlaceholder": "Wpisz miasto, np. Warszawa, Kraków, Wrocław",
     "searchAria": "Szukaj miasta lub gminy",
+    "clearSearchAria": "Wyczyść wyszukiwanie",
     "filterAll": "Wszystkie",
     "filterActive": "Działa teraz",
     "filterSoon": "Planowane",

@@ -38,16 +38,16 @@
       }, 4000);
     </script>
 
-    <link rel="stylesheet" href="./src/css/tokens.css?v=1.1.0" />
-    <link rel="stylesheet" href="./src/css/loader.css?v=1.1.0" />
-    <link rel="stylesheet" href="./src/css/main.css?v=1.1.0" />
-    <link rel="stylesheet" href="./src/css/sections.css?v=1.1.0" />
-    <link rel="stylesheet" href="./src/css/interactive.css?v=1.1.0" />
-    <link rel="stylesheet" href="./src/css/responsive.css?v=1.1.0" />
+    <link rel="stylesheet" href="./src/css/tokens.css?v=1.1.1" />
+    <link rel="stylesheet" href="./src/css/loader.css?v=1.1.1" />
+    <link rel="stylesheet" href="./src/css/main.css?v=1.1.1" />
+    <link rel="stylesheet" href="./src/css/sections.css?v=1.1.1" />
+    <link rel="stylesheet" href="./src/css/interactive.css?v=1.1.1" />
+    <link rel="stylesheet" href="./src/css/responsive.css?v=1.1.1" />
 
-    <script src="./src/js/i18n.js?v=1.1.0" defer></script>
-    <script src="./src/js/loader.js?v=1.1.0" defer></script>
-    <script src="./src/js/main.js?v=1.1.0" defer></script>
+    <script src="./src/js/i18n.js?v=1.1.1" defer></script>
+    <script src="./src/js/loader.js?v=1.1.1" defer></script>
+    <script src="./src/js/main.js?v=1.1.1" defer></script>
 
     <script type="application/ld+json">
       {
@@ -484,6 +484,19 @@
                 aria-label="Szukaj miasta lub gminy"
                 data-i18n-attr="placeholder:cities.searchPlaceholder,aria-label:cities.searchAria"
               />
+              <button
+                type="button"
+                id="city-search-clear"
+                class="city-search-clear"
+                aria-label="Wyczyść wyszukiwanie"
+                data-i18n-attr="aria-label:cities.clearSearchAria"
+                hidden
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18" />
+                  <path d="m6 6 12 12" />
+                </svg>
+              </button>
             </div>
 
             <div class="city-filter-pills" role="group" aria-label="Status miasta">
@@ -521,7 +534,7 @@
               </div>
               <h3 class="highlight-title" data-i18n="highlights.card1Title">Widżety na ekran główny</h3>
               <p class="highlight-body" data-i18n="highlights.card1Body">
-                Kompaktowy i średni widżet pokazują najbliższy odbiór prosto z lokalnej bazy, z odświeżaniem bez otwierania aplikacji.
+                Kompaktowy i średni widżet pokazują najbliższy odbiór z lokalnej bazy, bez uruchamiania aplikacji.
               </p>
             </article>
 
@@ -534,7 +547,7 @@
               </div>
               <h3 class="highlight-title" data-i18n="highlights.card2Title">Powiadomienia o 19:00</h3>
               <p class="highlight-body" data-i18n="highlights.card2Body">
-                Alerty na dzień przed odbiorem ustawiasz osobno dla każdego adresu. Synchronizacja w tle pokazuje wyłącznie pasek postępu i znika po zakończeniu.
+                Alerty na dzień przed odbiorem ustawiasz osobno dla każdego adresu. Synchronizacja w tle pokazuje pasek postępu i znika po zakończeniu.
               </p>
             </article>
 
@@ -547,7 +560,7 @@
               </div>
               <h3 class="highlight-title" data-i18n="highlights.card3Title">Aktualizacje z GitHuba</h3>
               <p class="highlight-body" data-i18n="highlights.card3Body">
-                Aplikacja przy starcie sprawdza najnowsze wydanie na GitHubie i pobiera sprawdzoną aktualizację APK z zachowaniem zapisanych adresów.
+                Aplikacja przy starcie sprawdza najnowsze wydanie na GitHubie i pobiera aktualizację APK bez utraty zapisanych adresów.
               </p>
             </article>
 
@@ -637,7 +650,7 @@
               <div class="faq-panel" id="faq-p4">
                 <div class="faq-panel-inner">
                   <p data-i18n="faq.a4">
-                    Od Androida 8.0 Oreo wzwyż (API 26+), w tym na najnowszych urządzeniach z Androidem 15.
+                    Od Androida 8.0 Oreo wzwyż, w tym na urządzeniach z Androidem 15.
                   </p>
                 </div>
               </div>

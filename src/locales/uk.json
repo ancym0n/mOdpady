@@ -189,6 +189,7 @@
     "lead": "mOdpady підключається напряму до Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, міських порталів Бидгоща, Торуня, Любліна, Сосновця, Глівіце та Пясечно, а також до бази EcoHarmonogram для понад 6 800 громад. Міста лише зі сканами PDF заплановані.",
     "searchPlaceholder": "Введіть місто, напр. Варшава, Краків, Вроцлав",
     "searchAria": "Пошук міста чи громади",
+    "clearSearchAria": "Очистити пошук",
     "filterAll": "Усі",
     "filterActive": "Працює зараз",
     "filterSoon": "Заплановано",

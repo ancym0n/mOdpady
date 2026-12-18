@@ -44,6 +44,12 @@
   --shadow-elevated: 0 14px 36px rgba(24, 30, 44, 0.08), 0 2px 8px rgba(24, 30, 44, 0.04);
   --shadow-phone: 0 28px 64px rgba(24, 30, 44, 0.14), 0 6px 18px rgba(24, 30, 44, 0.06);
 
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4.5px rgba(196, 18, 48, 0.42);
+  --focus-ring-dark: 0 0 0 2px #14171D, 0 0 0 4.5px rgba(242, 183, 5, 0.86);
+  --selection-bg: rgba(196, 18, 48, 0.16);
+  --scrollbar-thumb: rgba(43, 48, 58, 0.18);
+  --scrollbar-thumb-hover: rgba(43, 48, 58, 0.32);
+
   --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --container-max: 1160px;

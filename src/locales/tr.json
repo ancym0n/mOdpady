@@ -24,7 +24,7 @@
   },
   "nav": {
     "demo": "Video",
-    "pdf": "A4 Yazdır",
+    "pdf": "A4 yazdır",
     "segregation": "Ayrıştırma",
     "cities": "Şehirler",
     "faq": "SSS"
@@ -77,7 +77,7 @@
     "statusPaused": "Duraklatıldı"
   },
   "pdf": {
-    "eyebrow": "A4 Buzdolabı Baskısı",
+    "eyebrow": "A4 buzdolabı baskısı",
     "title": "Sayfayı kendi düzeninize göre kurun",
     "lead": "Uygulamada PDF oluşturmadan önce adres düzenini, sıralamayı ve yazı boyutunu seçin. Önizleme anında güncellenir.",
     "groupLayout": "Adres düzeni",
@@ -189,6 +189,7 @@
     "lead": "mOdpady doğrudan Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice ve Piaseczno belediye portalları ile 6.800'den fazla belediyeyi kapsayan EcoHarmonogram veritabanına bağlanır. Yalnızca PDF yayınlayan şehirler planlanmıştır.",
     "searchPlaceholder": "Şehir yazın, örn. Varşova, Krakov, Wroclaw",
     "searchAria": "Şehir veya belediye ara",
+    "clearSearchAria": "Aramayı temizle",
     "filterAll": "Tümü",
     "filterActive": "Şu an aktif",
     "filterSoon": "Planlandı",
@@ -229,9 +230,9 @@
   },
   "footer": {
     "tagline": "Reklamsız ve takipsiz atık toplama takvimi.",
-    "privacy": "Gizlilik Politikası",
-    "source": "GitHub Deposu",
-    "releases": "APK Sürümleri",
+    "privacy": "Gizlilik politikası",
+    "source": "GitHub deposu",
+    "releases": "APK sürümleri",
     "llms": "llms.txt",
     "license": "GPLv3 Lisansı · Android 8.0+"
   },

@@ -65,6 +65,11 @@
   font-size: 12px;
   font-weight: 800;
   cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, transform 130ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.phone-alert-pill:active {
+  transform: scale(0.96);
 }
 
 .phone-alert-pill[aria-pressed="true"] {
@@ -81,6 +86,7 @@
   border-radius: 14px;
   background: var(--surface);
   box-shadow: var(--shadow-card);
+  animation: softFadeIn 190ms var(--ease-spring);
 }
 
 .phone-alert-card[hidden] {
@@ -126,7 +132,15 @@
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
-  transition: background-color 150ms ease, color 150ms ease;
+  transition: background-color 150ms ease, color 150ms ease, transform 130ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.loc-chip:hover {
+  color: var(--text);
+}
+
+.loc-chip:active {
+  transform: scale(0.96);
 }
 
 .loc-chip[aria-pressed="true"] {
@@ -163,6 +177,7 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  animation: softFadeIn 190ms var(--ease-spring);
 }
 
 .pickup-card-head {
@@ -255,6 +270,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  animation: softFadeIn 200ms var(--ease-spring);
 }
 
 .cal-head {
@@ -352,7 +368,15 @@
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  transition: background-color 150ms ease, color 150ms ease;
+  transition: background-color 150ms ease, color 150ms ease, transform 130ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.mode-btn:hover {
+  color: var(--text);
+}
+
+.mode-btn:active {
+  transform: scale(0.97);
 }
 
 .mode-btn[aria-pressed="true"] {
@@ -427,7 +451,15 @@
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+  transition: background-color 150ms ease, color 150ms ease, transform 130ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.seg-btn:hover {
+  color: var(--text);
+}
+
+.seg-btn:active {
+  transform: scale(0.97);
 }
 
 .seg-btn[aria-pressed="true"] {
@@ -584,11 +616,19 @@
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
-  transition: transform 120ms ease, background-color 150ms ease, color 150ms ease;
+  transition: transform 130ms var(--ease-spring), background-color 150ms ease, color 150ms ease, box-shadow 180ms var(--ease-spring);
+}
+
+.seg-tab:hover {
+  background: var(--surface-subtle);
 }
 
 .seg-tab:active {
-  transform: scale(0.98);
+  transform: scale(0.97);
+}
+
+.seg-panel.is-swapping .seg-columns {
+  animation: softFadeIn 190ms var(--ease-spring);
 }
 
 .seg-tab[aria-selected="true"].tone-mt { background: var(--mt-bg); color: var(--mt-text); }
@@ -715,6 +755,7 @@
   left: 16px;
   top: 50%;
   transform: translateY(-50%);
+  z-index: 3;
   width: 18px;
   height: 18px;
   color: var(--text-secondary);
@@ -724,7 +765,7 @@
 .city-search-input {
   width: 100%;
   min-height: 48px;
-  padding: 0 16px 0 44px;
+  padding: 0 44px;
   border-radius: var(--radius-pill);
   border: 0;
   background: var(--surface);
@@ -732,10 +773,48 @@
   font-size: 15px;
   font-weight: 600;
   box-shadow: var(--shadow-card);
+  transition: box-shadow 180ms var(--ease-spring);
+}
+
+.city-search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .city-search-input::placeholder {
   color: var(--text-secondary);
+}
+
+.city-search-clear {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 150ms ease, background-color 150ms ease, transform 130ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.city-search-clear:hover {
+  color: var(--text);
+  background: var(--surface-muted);
+}
+
+.city-search-clear:active {
+  transform: translateY(-50%) scale(0.93);
+}
+
+.city-search-clear[hidden] {
+  display: none;
 }
 
 .city-filter-pills {
@@ -758,6 +837,15 @@
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, transform 130ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.city-filter-btn:hover {
+  color: var(--text);
+}
+
+.city-filter-btn:active {
+  transform: scale(0.97);
 }
 
 .city-filter-btn[aria-pressed="true"] {
@@ -808,6 +896,26 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  animation: softFadeIn 190ms var(--ease-spring);
+  transition: transform 180ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+@media (hover: hover) {
+  .city-card:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-elevated);
+  }
+}
+
+@keyframes softFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .city-name {

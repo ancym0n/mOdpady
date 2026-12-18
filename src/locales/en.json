@@ -24,7 +24,7 @@
   },
   "nav": {
     "demo": "Video",
-    "pdf": "A4 Print",
+    "pdf": "A4 print",
     "segregation": "Sorting",
     "cities": "Cities",
     "faq": "FAQ"
@@ -189,6 +189,7 @@
     "lead": "mOdpady connects directly to Warszawa 19115, Ekosystem Wroclaw, SmiecioPlan, municipal portals for Bydgoszcz, Torun, Lublin, Sosnowiec, Gliwice, and Piaseczno, and EcoHarmonogram across more than 6,800 municipalities. Scanned PDF cities remain planned.",
     "searchPlaceholder": "Type a city, e.g. Warszawa, Krakow, Wroclaw",
     "searchAria": "Search city or municipality",
+    "clearSearchAria": "Clear search",
     "filterAll": "All",
     "filterActive": "Active now",
     "filterSoon": "Planned",
