@@ -1,32 +1,49 @@
 # mOdpady
 
-> Free, open-source GPLv3 Android application that stores Polish municipal waste pickup schedules offline, with home screen widgets, 19:00 day-before reminders, and printable A4 PDF sheets.
+> Free, open-source GPLv3 Android application for offline municipal waste collection schedules in Poland across 27 major cities and over 6,800 municipalities, with 19:00 day-before reminders, home screen widgets, and printable A4 PDF sheets.
 
-- Website: https://ancymon.dev/mOdpady/
-- GitHub: https://github.com/ancym0n/mOdpady
-- Latest APK: https://github.com/ancym0n/mOdpady/releases/latest/download/mOdpady.apk
-- Privacy policy: https://ancymon.dev/mOdpady/privacy/
-- Author: [ancymon](https://ancymon.dev/)
+mOdpady connects directly from the user's phone to official municipal schedule APIs and portals, then stores all pickup dates in a local Room database so the app works without internet access. There are no user accounts, intermediary backend servers, analytics, or advertisements.
 
-## Features
+## Links
 
-- Offline schedule cache: Stores waste pickup dates locally in Room so lists, widgets, and PDF export work offline.
-- Multi-address switcher: Saves multiple locations under custom names such as Dom or Praca with one merged timeline.
-- Home screen widgets: Compact and medium widgets show the next pickup date on the Android home screen.
-- Reliable 19:00 alerts: Schedules day-before reminders using WorkManager and AlarmManager with per-location controls.
-- Custom A4 PDF generator: Exports printable A4 schedules in separate pages or combined table layouts sorted by date or fraction.
-- Sorting guide: Lists local rules for plastics and metals, paper, glass, bio waste, and mixed waste in four languages.
-- Four languages: Interface available in Polish, English, Ukrainian, and Turkish.
+- [Official website](https://ancymon.dev/mOdpady/): Interactive app showcase, live 5-fraction sorting guide, and Polish city coverage explorer.
+- [GitHub repository](https://github.com/ancym0n/mOdpady): Full GPLv3 Kotlin and Jetpack Compose source code.
+- [Latest Android APK (v1.1.0)](https://github.com/ancym0n/mOdpady/releases/latest/download/mOdpady.apk): Direct signed release binary for Android 8.0 and newer.
+- [Release history](https://github.com/ancym0n/mOdpady/releases): Versioned APK releases with changelog notes and SHA-256 verification.
+- [Privacy policy](https://ancymon.dev/mOdpady/privacy/): Summary of local on-device storage and direct municipal network requests.
+- [Author](https://ancymon.dev/): Project author homepage.
 
-## Supported cities
+## Core features
 
-- Warsaw: Warszawa 19115 API and official municipal PDF parser.
-- Wroclaw: Ekosystem Wroclaw schedule API.
-- Poland nationwide: EcoHarmonogram coverage across more than 6,800 Polish cities, towns, and gminas, including Gdansk, Rzeszow, Opole, Bielsko-Biala, Bialystok, Czestochowa, Tychy, Bytom, Zabrze, Sopot, and Pruszkow.
-- Municipal portals and SmiecioPlan: Direct integrations for Krakow, Poznan, Lodz, Katowice, Szczecin, Gdynia, Zielona Gora, Gorzow Wielkopolski, Bydgoszcz ProNatura, Torun MPO, Lublin KOM-EKO, Sosnowiec Remondis, Gliwice XLSX, and Piaseczno.
-- Cities queued for future releases with scanned PDFs only: Olsztyn, Kielce, Radom, Rybnik, Legionowo, and Marki.
+- **Offline Room database**: Synced schedules remain available without mobile data or Wi-Fi across lists, calendars, widgets, reminders, and PDF export.
+- **Multi-address management**: Save multiple homes, apartments, or family properties under custom names such as Dom or Praca, and filter or merge them on a single timeline.
+- **Home screen widgets**: Compact and medium widgets display the next collection date directly from local storage without opening the app.
+- **19:00 day-before reminders**: WorkManager and AlarmManager alerts notify before pickup day per saved location; background data sync displays only a temporary progress bar that disappears when finished.
+- **A4 fridge-print PDF builder**: Export black-on-white A4 schedule sheets tailored for home printers, choosing separate pages or a single combined list, sorting by date or waste fraction, and standard or large print sizing.
+- **5-fraction Polish sorting guide**: Dedicated accept/reject guidance for plastics and metals, paper, glass, bio waste, and mixed residual waste synced in four languages.
+- **GitHub release updates**: Checks GitHub Releases on launch and supports installing verified APK updates while preserving saved locations.
+- **Four full UI languages**: Polish, English, Ukrainian, and Turkish across interface controls, weekday labels, and waste sorting categories.
 
-## Platform and privacy
+## Supported coverage in Poland
 
-- Android 8.0 Oreo and newer (`minSdk` 26, Kotlin, Jetpack Compose, Material 3).
-- Contains zero analytics, zero telemetry, and zero user accounts. Saved addresses and pickup data stay on the device and query public municipal schedule endpoints.
+27 major Polish cities and over 6,800 municipalities are active out of the box:
+
+- **Warsaw**: Warszawa 19115 API and official municipal PDF parser.
+- **Wroclaw**: Ekosystem Wroclaw schedule API.
+- **EcoHarmonogram (6,800+ municipalities)**: Nationwide resolver including Gdansk, Bialystok, Czestochowa, Rzeszow, Bielsko-Biala, Zabrze, Bytom, Tychy, Opole, Pruszkow, and Sopot, plus thousands of smaller towns and rural gminas.
+- **SmiecioPlan (8 cities)**: Direct integration for Krakow, Lodz, Poznan, Szczecin, Katowice, Gdynia, Zielona Gora, and Gorzow Wielkopolski.
+- **Direct municipal portals (6 cities)**: Custom clients for Bydgoszcz (ProNatura), Lublin (KOM-EKO), Torun (MPO), Sosnowiec (Remondis), Gliwice (XLSX schedules), and Piaseczno.
+- **Planned future support (6 scanned-PDF-only cities)**: Radom, Kielce, Olsztyn, Rybnik, Legionowo, and Marki are clearly marked as planned inside the app and coverage explorer until machine-readable sources become available.
+
+## Technical and privacy facts
+
+- **Platform**: Native Android app written in Kotlin with Jetpack Compose, Material 3, Room, and WorkManager.
+- **OS compatibility**: Android 8.0 Oreo (`minSdk` 26) through Android 15.
+- **License**: GNU General Public License v3.0 (GPLv3).
+- **Privacy**: Zero user accounts, zero GPS location collection, zero third-party SDKs, and zero telemetry. Addresses are entered manually and queried only against official municipal schedule endpoints.
+
+## Quick answers
+
+- **Does mOdpady work without internet?** Yes. Internet is only needed when adding a new address, refreshing schedules, or checking GitHub Releases for an update.
+- **Can I track multiple apartments or cities in one app?** Yes. Each saved location uses its matching city provider and appears together or filtered by location in the schedule view and A4 PDF export.
+- **How do I check if a smaller Polish village or town is supported?** Open the app and search your town in the address picker; over 6,800 gminas publishing via EcoHarmonogram resolve automatically.

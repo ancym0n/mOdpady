@@ -68,7 +68,7 @@
     if (cache[lang]) {
       return Promise.resolve(cache[lang]);
     }
-    var url = getBasePath() + "/src/locales/" + encodeURIComponent(lang) + ".json?v=1.1.1";
+    var url = getBasePath() + "/src/locales/" + encodeURIComponent(lang) + ".json?v=1.1.2";
     var ctrl = typeof AbortController === "function" ? new AbortController() : null;
     var timer = ctrl
       ? setTimeout(function () {
